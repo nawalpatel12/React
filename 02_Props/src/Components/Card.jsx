@@ -20,7 +20,11 @@ const Card = (props) => {
       </div>
 
       <div className="card-barcode">
-        <Barcode className="card-barcode-icon" preserveAspectRatio="none" />
+        <Barcode />
+        <Barcode />
+        <Barcode />
+        <Barcode />
+        <Barcode />
       </div>
     </div>
   );
