@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Facebook, Linkedin } from 'lucide-react';
+import { MapPin, Phone, Mail } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -28,14 +28,28 @@ export default function Footer() {
                 className="w-8 h-8 rounded-full bg-gray-400/30 flex items-center justify-center text-gray-600 hover:bg-blue-600 hover:text-white transition-colors duration-300"
                 aria-label="Facebook"
               >
-                <Facebook size={14} />
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="w-3.5 h-3.5"
+                  aria-hidden="true"
+                >
+                  <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5H16.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z" />
+                </svg>
               </a>
               <a
                 href="#"
                 className="w-8 h-8 rounded-full bg-gray-400/30 flex items-center justify-center text-gray-600 hover:bg-blue-700 hover:text-white transition-colors duration-300"
                 aria-label="LinkedIn"
               >
-                <Linkedin size={14} />
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="w-3.5 h-3.5"
+                  aria-hidden="true"
+                >
+                  <path d="M5.3 8.4H2.1V21h3.2V8.4zM3.7 3A1.9 1.9 0 1 0 3.7 6.8 1.9 1.9 0 0 0 3.7 3zM21.9 13.8c0-3.8-2-5.6-4.7-5.6-2.2 0-3.2 1.2-3.7 2V8.4H10.3V21h3.2v-6.2c0-1.6.3-3.2 2.3-3.2 2 0 2 1.8 2 3.3V21h3.2l.9-7.2z" />
+                </svg>
               </a>
             </div>
           </div>
