@@ -45,7 +45,7 @@ function HeroSection() {
             </h2>
 
             {/* Description */}
-            <p className="mt-2 sm:mt-6 max-w-xl text-base sm:text-lg text-blue-100 leading-relaxed">
+            <p className="mt-2 sm:mt-6 max-w-xl text-base sm:text-md text-blue-100 ">
               Gain complete visibility and control over inventory, sales,
               payments, promotions, and distributor performance — all from one
               intelligent platform.

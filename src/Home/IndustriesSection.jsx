@@ -81,7 +81,7 @@ export default function IndustriesSection() {
     <section className="bg-[#dbecf9] w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8 text-white">
       <div className="max-w-7xl mx-auto sm:px-4 ">
         {/* Section Heading */}
-        <h1 className="text-center pb-4 sm:py-10 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white">
+        <h1 className="text-center pb-4 sm:py-10 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-black">
           Industries We Serve
         </h1>
 

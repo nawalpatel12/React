@@ -1,28 +1,52 @@
-import React, { useState, useEffect } from 'react';
-import { Users, TrendingUp } from 'lucide-react';
+
+import React, { useState, useEffect } from "react";
+import { Users, TrendingUp } from "lucide-react";
 
 const trustedImages = [
-  { id: 1, src: '/trusted3.webp', alt: 'Trusted Brands Slide 1' },
-  { id: 2, src: '/trusted2.webp', alt: 'Trusted Brands Slide 2' },
-  { id: 3, src: '/trusted1.webp', alt: 'Trusted Brands Slide 3' },
+  { id: 1, src: "/trusted3.webp", alt: "Trusted Brands Slide 1" },
+  { id: 2, src: "/trusted2.webp", alt: "Trusted Brands Slide 2" },
+  { id: 3, src: "/trusted1.webp", alt: "Trusted Brands Slide 3" },
 ];
 
 export default function TrustedSection() {
   const [activeSlide, setActiveSlide] = useState(0);
+  const [transitionEnabled, setTransitionEnabled] = useState(true);
 
-  // Auto-play swiper effect
+  // Add the first slide at the end for infinite looping
+  const slides = [...trustedImages, trustedImages[0]];
+
   useEffect(() => {
     const interval = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % trustedImages.length);
-    }, 4000);
+      setActiveSlide((prev) => prev + 1);
+    }, 3000);
+
     return () => clearInterval(interval);
   }, []);
+
+  // Reset to the first slide after the cloned slide finishes
+  const handleTransitionEnd = () => {
+    if (activeSlide === trustedImages.length) {
+      setTransitionEnabled(false);
+      setActiveSlide(0);
+    }
+  };
+
+  // Re-enable transition after resetting
+  useEffect(() => {
+    if (!transitionEnabled) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          setTransitionEnabled(true);
+        });
+      });
+    }
+  }, [transitionEnabled]);
 
   return (
     <section className="bg-white w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto sm:px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-12 lg:gap-20 items-center">
-          
+
           {/* Left Column: Copy & Stats */}
           <div className="flex flex-col space-y-3 sm:space-y-8">
             <div className="space-y-2 sm:space-y-4">
@@ -31,7 +55,10 @@ export default function TrustedSection() {
               </h1>
               <div className="w-20 h-1.5 bg-[#0e5288] rounded-full" />
               <p className="text-gray-600 leading-relaxed max-w-xl text-sm sm:text-base">
-                HSPL’s esteemed customers derive huge business benefits as a result of the automation of after-sales value-chain using our state-of-the-art technology solutions. We are proud to maintain long, trusted associations with global leaders.
+                HSPL’s esteemed customers derive huge business benefits as a
+                result of the automation of after-sales value-chain using our
+                state-of-the-art technology solutions. We are proud to maintain
+                long, trusted associations with global leaders.
               </p>
             </div>
 
@@ -63,17 +90,24 @@ export default function TrustedSection() {
             </div>
           </div>
 
-          {/* Right Column: Swiper Carousel */}
+          {/* Right Column: Infinite Swiper Carousel */}
           <div>
             <section className="w-full">
               <div className="relative w-full pb-12 overflow-hidden">
-                <div 
-                  className="flex transition-transform duration-500 ease-in-out"
-                  style={{ transform: `translateX(-${activeSlide * 100}%)` }}
+                <div
+                  onTransitionEnd={handleTransitionEnd}
+                  className={`flex ${
+                    transitionEnabled
+                      ? "transition-transform duration-500 ease-in-out"
+                      : ""
+                  }`}
+                  style={{
+                    transform: `translateX(-${activeSlide * 100}%)`,
+                  }}
                 >
-                  {trustedImages.map((img) => (
-                    <div 
-                      key={img.id}
+                  {slides.map((img, index) => (
+                    <div
+                      key={index}
                       className="w-full shrink-0 flex-none"
                     >
                       <div className="relative w-full h-full overflow-hidden rounded-sm group sm:p-10 content-center">
@@ -87,8 +121,6 @@ export default function TrustedSection() {
                     </div>
                   ))}
                 </div>
-
-                
               </div>
             </section>
           </div>

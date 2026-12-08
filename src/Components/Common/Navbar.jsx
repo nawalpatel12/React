@@ -31,7 +31,7 @@ function DesktopDropdown({ title, items }) {
         className="flex items-center gap-1 text-gray-800 hover:text-sky-600 font-bold text-sm focus:outline-none cursor-pointer"
       >
         <span>{title}</span>
-        <ChevronDown className="w-4 h-4 transition-transform duration-300 ease-in-out group-hover:rotate-180 text-gray-800 group-hover:text-sky-600" />
+        <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180 text-sky-600 group-hover:text-sky-600" />
       </button>
 
       <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-b-lg border-t-2 border-sky-500 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 z-50">
@@ -61,7 +61,7 @@ function MobileDropdown({ title, items }) {
         className="flex items-center gap-1 text-gray-800 hover:text-sky-600 font-medium text-sm focus:outline-none"
       >
         <span>{title}</span>
-        <ChevronDown className="w-4 h-4 transition-transform duration-300 ease-in-out group-hover:rotate-180" />
+        <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180 text-sky-600" />
       </button>
       <div className="hidden group-hover:block bg-white shadow-lg rounded-b-lg border-t-2 border-sky-600 mt-2 z-50">
         <div className="py-2">
@@ -86,9 +86,9 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="w-full bg-white shadow-xs sticky top-0 z-50">
+    <header className="w-full bg-white shadow-xs sticky font-sans top-0 z-50">
       <div className="mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16 sm:h-20">
+        <div className="flex  items-center h-16 sm:h-20">
           
           {/* Logo & Subtitle */}
           <div className="shrink-0 flex items-center gap-2">
@@ -107,11 +107,11 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex gap-x-5 lg:pe-24 items-center">
+          <div className="hidden md:flex gap-x-9.5 lg:pe-24 items-center ">
             <nav className="flex items-center gap-2 lg:gap-8">
               <a
                 href="/"
-                className="text-gray-800 hover:text-sky-600 font-bold text-sm transition-colors"
+                className="text-gray-800 ml-105 leading-1.5 hover:text-sky-600 font-bold text-sm transition-colors"
               >
                 Home
               </a>
