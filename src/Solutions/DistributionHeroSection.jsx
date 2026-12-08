@@ -1,28 +1,58 @@
-import React from 'react'
-
-const DistributionHeroSection = () => {
-    const handleLearnMore = () => {
-        // Logic for handling "Learn More" button click
-        console.log('Learn More button clicked');
-    }
-
-    const handleLearnLess = () => {
-        // Logic for handling "Learn Less" button click
-        console.log('Learn Less button clicked');
-    }
-
+export default function DistributionHeroSection({ onBookDemo }) {
   return (
-    <div className='bg-white items-center p-12'>
-      <h1 className="text-3xl font-bold mb-4">Distribution Hero Section</h1>
-      <p>This is the hero section for the distribution solutions.</p>
-      <button onClick={handleLearnMore} className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 p-4">
-        Learn More
-      </button>
-      <button onClick={handleLearnLess} className="bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600 p-4">
-        Learn Less
-      </button>
-    </div>
-  )
+    <section className="bg-white w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto sm:px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-16 items-center">
+          {/* Left Column: Hero Visual */}
+          <div className="order-2 lg:order-1 relative w-full h-52 sm:h-72 lg:h-full min-h-65 rounded-xl overflow-hidden">
+            <img
+              src="/shivit.webp"
+              alt="Distribution management operations"
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover object-center"
+            />
+          </div>
+
+          {/* Right Column: Content & CTA */}
+          <div className="order-1 lg:order-2 space-y-4 sm:space-y-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-(--primary) text-xs font-bold uppercase tracking-wider">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-(--primary) opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-(--primary)" />
+              </span>
+              Next-Gen Distribution
+            </div>
+
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-(--primary) leading-[1.1]">
+              Revolutionize Your <br />
+              <span className="text-(--primary)">Operations</span>
+            </h1>
+
+            <h2 className="text-lg sm:text-xl font-semibold text-slate-700 leading-snug max-w-lg">
+              With Advanced Distribution <br />
+              Management System Software
+            </h2>
+
+            <p className="text-sm sm:text-base text-slate-500 leading-relaxed max-w-xl">
+              Unlock your business potential with our cutting-edge software.
+              Streamline order processing, optimise inventory management, and
+              leverage data analytics for informed decision-making. Achieve
+              excellence and accelerate your growth trajectory today.
+            </p>
+
+            <div className="pt-4 mb-4">
+              <button
+                type="button"
+                onClick={onBookDemo}
+                className="bg-[#0e5288] hover:bg-black text-white px-5 py-2.5 rounded-md font-bold transition-all active:scale-95 cursor-pointer"
+              >
+                Book A Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }
- 
-export default DistributionHeroSection

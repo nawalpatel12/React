@@ -8,7 +8,7 @@ import CaseStudySection from "./Home/CaseStudySection";
 import RelatedBlogsSection from "./Home/RelatedBlogsSection";
 import Banner from "./Components/Common/Banner";
 import Footer from "./Components/Common/Footer";
-import DistributionHeroSection from "./Solutions/DistributionHeroSection";
+
 
 export default function App() {
   return (
@@ -23,7 +23,7 @@ export default function App() {
       <RelatedBlogsSection />
       <Banner />
       <Footer />
-      <DistributionHeroSection />
+      
     </div>
   );
 }
