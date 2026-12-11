@@ -72,7 +72,7 @@ export const RETAIL_PARTNER_PAGE_DATA = {
   coreFunctionality: {
     title: "Core Functionality",
     subtitle:
-      "Automate retail ordering, beat execution, and field seller visibility across territories.",
+      "The core of a 2025 partner app is built on self-service and real-time synchronization, allowing retailers to manage their business without constant manual intervention from sales reps.",
     eyebrow: "How it works",
     imageSrc: "/images/retail-partner-preview.jpg",
     imageAlt: "Retail partner app functionality preview",
@@ -117,36 +117,38 @@ export const RURAL_DEVELOPMENT_PAGE_DATA = {
   coreFunctionality: {
     title: "Core Functionality",
     subtitle:
-      "Automate retail ordering, beat execution, and field seller visibility across territories.",
+      'The hallmark of a 2025 rural distribution system is its ability to handle "The Last Mile" where traditional infrastructure often fails.',
     eyebrow: "How it works",
     imageSrc: "/images/retail-partner-preview.jpg",
     imageAlt: "Retail partner app functionality preview",
     features: [
       {
-        title: "Real-Time Inventory & Catalog Management",
+        title: "Offline-Ready Mobile Operations",
         description:
-          'Retailers can view live stock levels across multiple warehouses and stores. This prevents "out-of-stock" frustrations and allows for back-in-stock alerts and visibility into item availability by specific location.',
+          'Given rural connectivity gaps, apps in 2025 are designed with "offline-first" architecture. Field agents can log sales, track inventory, and issue receipts without an active signal; the data automatically syncs once they reach a "connected" zone.',
       },
       {
-        title: "Intelligent Ordering & Reordering",
+        title: "Micro-Distribution & Van Sales",
         description:
-          "Apps feature automated replenishment triggered when stock hits predefined thresholds. Advanced systems use AI for predictive replenishment, analyzing historical trends to suggest optimal order quantities.",
+          "Systems support mobile warehouses (vans or motorbikes) that sell directly to small village shops. This includes real-time tracking of van stock and automated reconciliation of cash collected at the end of each day.",
       },
       {
-        title: "B2B-Specific Checkout & Financing",
+        title: "Intelligent Route Optimization",
         description:
-          "Unlike B2C apps, partner apps support complex B2B payment methods, including buying on account, installment plans, and pay-by-loan. They also integrate CPQ (Configure, Price, Quote) tools for custom-configured products with variable pricing structures.",
+          "AI-driven mapping tools calculate the most efficient paths across unpaved or seasonal roads, accounting for local weather patterns and regional market days to maximize coverage and minimize fuel costs.",
       },
       {
-        title: "Omnichannel Integration",
+        title: "Localized Credit & Payments",
         description:
-          "A unified experience where a retailer can research products on a desktop, place an order via the mobile app, and track fulfillment in real-time. This includes Click and Collect (BOPIS) for professional partners.",
+          "Integration with rural-specific digital wallets and micro-financing platforms allows distributors to offer credit to small shopkeepers based on their purchase history, bypassing the need for formal bank collateral.",
       },
       {
-        title: "Advanced Tracking & Logistics",
+        title: "Secondary Sales Visibility",
         description:
-          "Integrated Order Management Systems (OMS) route orders to the most cost-effective warehouse. Retailers receive live GPS tracking for their deliveries and can manage returns or damaged goods directly through the app.",
+          'HQ can see exactly what is moving from the local distributor to the individual village retailer (secondary sales), rather than just knowing what they shipped to the warehouse (primary sales). This prevents "stock dumping" and ensures shelf availability.',
       },
     ],
   },
+
+  
 };

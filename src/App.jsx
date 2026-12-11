@@ -24,8 +24,11 @@ import CoreAdvantagesSection from "./Solutions/Sales/CoreAdvantagesSection";
 import {
   SALES_TEAM_PAGE_DATA,
   RETAIL_PARTNER_PAGE_DATA,
-  RURAL_DEVELOPMENT_PAGE_DATA
-} from ".data/solutionPagesDataSection";
+  RURAL_DEVELOPMENT_PAGE_DATA,
+} from "./data/solutionPagesDataSection";
+import BrandBuddyHeroSection from "./Solutions/Brand/BrandBuddyHeroSection";
+import BrandBuddyWorkflowSection from "./Solutions/Brand/BrandBuddyWorkflowSection";
+import BrandBuddyValueSection from "./Solutions/Brand/BrandBuddyValueSection";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -68,6 +71,10 @@ const SOLUTION_ROUTES = {
       },
     },
   },
+  "/rural-distribution-management": {
+    data: RURAL_DEVELOPMENT_PAGE_DATA,
+    featureOverrides: {},
+  },
 };
 
 export default function App() {
@@ -101,6 +108,17 @@ export default function App() {
         <WhyChooseSection />
         <FaqSection />
         <OtherServicesSection />
+        <Banner />
+      </PageLayout>
+    );
+  }
+
+  if (pathname === "/brand-engagement-suite") {
+    return (
+      <PageLayout>
+        <BrandBuddyHeroSection />
+        <BrandBuddyValueSection />
+        <BrandBuddyWorkflowSection />
         <Banner />
       </PageLayout>
     );

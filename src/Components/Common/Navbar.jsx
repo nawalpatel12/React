@@ -55,7 +55,7 @@ function DesktopDropdown({ title, items }) {
 
 function MobileDropdown({ title, items }) {
   return (
-    <div className="relative group flex flex-col my-2">
+    <div className="relative group flex  flex-col my-2">
       <button 
         type="button"
         className="flex items-center gap-1 text-gray-800 hover:text-sky-600 font-medium text-sm focus:outline-none"
@@ -141,13 +141,13 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Hamburger Button */}
-          <div className="md:hidden flex items-center justify-between">
+          <div className="md:hidden flex items-center">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="text-gray-700 hover:text-sky-600 focus:outline-none p-1"
+              className="text-gray-700 hover:text-sky-600 focus:outline-none p-1 "
             >
-              {mobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
+              {mobileMenuOpen ? <X size={16} /> : <Menu size={16} />}
             </button>
           </div>
 

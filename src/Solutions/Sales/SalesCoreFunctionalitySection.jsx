@@ -3,8 +3,7 @@ import { CircleCheck } from "lucide-react";
 import {
   SALES_TEAM_PAGE_DATA,
   applyFeatureOverrides,
-  RURAL_DEVELOPMENT_PAGE_DATA,
-} from "../../data/solutionPagesDataSection.";
+} from "../../data/solutionPagesDataSection";
 
 const DEFAULT_CORE = SALES_TEAM_PAGE_DATA.coreFunctionality;
 
