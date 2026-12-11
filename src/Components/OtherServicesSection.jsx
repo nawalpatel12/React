@@ -6,36 +6,36 @@ const OTHER_SERVICES = [
     title: "Sales Team Automation",
     description:
       "Single platform that captures market demand, manages merchandising, journey planning & tracking for salesforce in real time.",
-    icon: "/images/team.png",
+    icon: "/team.webp",
     href: "/sales-team-automation",
   },
   {
     title: "Retail Partner App",
     description:
       "Discover new RTM (Route-to-market) and directly communicate with your retailers efficiently.",
-    icon: "/images/partner.png",
+    icon: "/partner.webp",
     href: "/retail-partner-app",
   },
   {
     title: "Asset Tracking System",
     description:
       "Tracking & Monitoring of Asset Deployments at Retail outlets and dealers with precision.",
-    icon: "/images/asset.png",
+    icon: "/asset.webp",
     href: "/asset-tracking-system",
   },
   {
     title: "Rural Distribution Management",
     description:
       "Expand your rural sales channels to match the pace of rural economic growth and reach.",
-    icon: "/images/rural.png",
+    icon: "/rural.webp",
     href: "/rural-distribution-management",
   },
   {
     title: "AI & Data Intelligence",
     description:
       "Cutting edge AI to generate actionable insights from your distribution data and trends.",
-    icon: "/images/ai.png",
-    href: "/aI-and-data-intelligence",
+    icon: "/ai.webp",
+    href: "/ai-and-data-intelligence",
   },
 ];
 

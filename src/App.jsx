@@ -1,3 +1,4 @@
+// src/App.jsx
 import Navbar from "./Components/Common/Navbar";
 import HeroSection from "./Home/HeroSection";
 import TrustedSection from "./Home/TrustedSection";
@@ -8,22 +9,91 @@ import CaseStudySection from "./Home/CaseStudySection";
 import RelatedBlogsSection from "./Home/RelatedBlogsSection";
 import Banner from "./Components/Common/Banner";
 import Footer from "./Components/Common/Footer";
-import DistributionHeroSection from "./Solutions/DistributionHeroSection";
-import TradePulseSection from "./Solutions/TradePulseSection";
-import EmpowerSection from "./Solutions/EmpowerSection";
-import BrandBuddyFeaturesSection from "./Solutions/BrandBuddyFeaturesSection";
-import WhyChooseSection from "./Solutions/WhyChooseSection";
-import FaqSection from "./Solutions/FaqSection";
+import DistributionHeroSection from "./Solutions/Distribution/DistributionHeroSection";
+import TradePulseSection from "./Solutions/Distribution/TradePulseSection";
+import EmpowerSection from "./Solutions/Distribution/EmpowerSection";
+import BrandBuddyFeaturesSection from "./Solutions/Distribution/BrandBuddyFeaturesSection";
+import WhyChooseSection from "./Solutions/Distribution/WhyChooseSection";
+import FaqSection from "./Solutions/Distribution/FaqSection";
 import OtherServicesSection from "./Components/OtherServicesSection";
+import ArticlesPage from "./Resources/ArticlesPage";
+import SalesTeamHeroSection from "./Solutions/Sales/SalesTeamHeroSection";
+import SalesCoreFunctionalitySection from "./Solutions/Sales/SalesCoreFunctionalitySection";
+import ContentCapabilitiesSection from "./Solutions/Sales/ContentCapabilitiesSection";
+import CoreAdvantagesSection from "./Solutions/Sales/CoreAdvantagesSection";
+import {
+  SALES_TEAM_PAGE_DATA,
+  RETAIL_PARTNER_PAGE_DATA,
+  RURAL_DEVELOPMENT_PAGE_DATA
+} from ".data/solutionPagesDataSection";
+
+function PageLayout({ children, className = "" }) {
+  return (
+    <div className={`min-h-screen ${className}`}>
+      <Navbar />
+      {children}
+      <Footer />
+    </div>
+  );
+}
+
+function SolutionPageTemplate({ data, featureOverrides = {} }) {
+  return (
+    <PageLayout>
+      <SalesTeamHeroSection {...data.hero} />
+      <SalesCoreFunctionalitySection
+        {...data.coreFunctionality}
+        featureOverrides={featureOverrides}
+      />
+      <ContentCapabilitiesSection />
+      <CoreAdvantagesSection />
+      <RelatedBlogsSection />
+      <OtherServicesSection />
+      <Banner />
+    </PageLayout>
+  );
+}
+
+const SOLUTION_ROUTES = {
+  "/sales-team-automation": {
+    data: SALES_TEAM_PAGE_DATA,
+    featureOverrides: {},
+  },
+  "/retail-partner-app": {
+    data: RETAIL_PARTNER_PAGE_DATA,
+    featureOverrides: {
+      "Secondary Order Capture": {
+        description:
+          "Capture distributor and retail orders faster with real-time stock checks, scheme eligibility, and instant invoice sync.",
+      },
+    },
+  },
+};
 
 export default function App() {
-  const isDistributionPage =
-    window.location.pathname === "/distributor-operations-platform";
+  const pathname = window.location.pathname;
+  const solutionConfig = SOLUTION_ROUTES[pathname];
 
-  if (isDistributionPage) {
+  if (solutionConfig) {
     return (
-      <div className="min-h-screen">
-        <Navbar />
+      <SolutionPageTemplate
+        data={solutionConfig.data}
+        featureOverrides={solutionConfig.featureOverrides}
+      />
+    );
+  }
+
+  if (pathname === "/article") {
+    return (
+      <PageLayout>
+        <ArticlesPage />
+      </PageLayout>
+    );
+  }
+
+  if (pathname === "/distributor-operations-platform") {
+    return (
+      <PageLayout>
         <DistributionHeroSection />
         <TradePulseSection />
         <EmpowerSection />
@@ -32,14 +102,12 @@ export default function App() {
         <FaqSection />
         <OtherServicesSection />
         <Banner />
-        <Footer />
-      </div>
+      </PageLayout>
     );
   }
 
   return (
-    <div className="min-h-screen bg-slate-950">
-      <Navbar />
+    <PageLayout className="bg-slate-950">
       <HeroSection />
       <TrustedSection />
       <SolutionsGridSection />
@@ -48,8 +116,6 @@ export default function App() {
       <CaseStudySection />
       <RelatedBlogsSection />
       <Banner />
-      <Footer />
-      
-    </div>
+    </PageLayout>
   );
 }

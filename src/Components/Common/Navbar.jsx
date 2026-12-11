@@ -141,7 +141,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Hamburger Button */}
-          <div className="md:hidden flex items-center">
+          <div className="md:hidden flex items-center justify-between">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
