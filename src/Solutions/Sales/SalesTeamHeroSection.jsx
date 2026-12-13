@@ -10,7 +10,7 @@ export default function SalesTeamHeroSection({
   buttonHref = "/book-demo",
 }) {
   return (
-    <section className="relative flex h-60 w-full items-center justify-center overflow-hidden sm:h-87.5 md:h-87.5">
+    <section className="relative flex h-72 w-full items-center justify-center overflow-hidden sm:h-96 md:h-112">
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 h-full w-full">
         <img

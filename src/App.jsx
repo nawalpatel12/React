@@ -27,10 +27,15 @@ import {
   RURAL_DEVELOPMENT_PAGE_DATA,
   ASSETS_TRACKING_PAGE_DATA,
   AI_AND_INTELLIGENTS_PAGE_DATA,
+  ABOUT_US_PAGE_DATA,
 } from "./data/solutionPagesDataSection";
 import BrandBuddyHeroSection from "./Solutions/Brand/BrandBuddyHeroSection";
 import BrandBuddyWorkflowSection from "./Solutions/Brand/BrandBuddyWorkflowSection";
 import BrandBuddyValueSection from "./Solutions/Brand/BrandBuddyValueSection";
+import AboutUsHeroSection from "./About_Us/About/AboutUsHeroSection";
+import AboutOverviewSection from "./About_Us/About/AboutOverviewSection";
+import AboutExperienceSection from "./About_Us/About/AboutExperienceSection";
+import AboutTeamSection from "./About_Us/About/AboutTeamSection";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -133,6 +138,19 @@ export default function App() {
     );
   }
 
+  if (pathname === "/about-us") {
+    return (
+      <PageLayout>
+        <AboutUsHeroSection {...ABOUT_US_PAGE_DATA.hero} />
+        <AboutOverviewSection {...ABOUT_US_PAGE_DATA.overview} />
+        <AboutExperienceSection {...ABOUT_US_PAGE_DATA.experience} />
+        <AboutTeamSection {...ABOUT_US_PAGE_DATA.team} />
+        <RelatedBlogsSection /> 
+        <Banner />
+      </PageLayout>
+    );
+  }
+
   if (pathname === "/article") {
     return (
       <PageLayout>
@@ -170,6 +188,7 @@ export default function App() {
       </PageLayout>
     );
   }
+
 
   return (
     <PageLayout className="bg-slate-950">

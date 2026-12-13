@@ -32,6 +32,9 @@ import {
   Wrench,
   ShieldCheck,
   FileCheck,
+  MapPinned,
+  Store,
+  TrendingUp,
 } from "lucide-react";
 
 export function applyFeatureOverrides(baseFeatures, overrides = {}) {
@@ -677,5 +680,69 @@ export const AI_AND_INTELLIGENTS_PAGE_DATA = {
     subtitle:
       "The integration of data intelligence into 2025 business models provides several distinct competitive advantages:",
     advantages: AI_CORE_ADVANTAGES,
+  },
+};
+
+export const ABOUT_US_PAGE_DATA = {
+  hero: {
+    title: "We help you grow your business",
+    subtitle: "Let us tell you a little bit more about us",
+  },
+  overview: {
+    paragraphs: [
+      "SalesFusion helps CPG brands transform their Sales & Distribution Management, making operations more effective, efficient, and transparent.",
+      "SalesFusion is a specialist in Distribution Automation, delivering an integrated Route-to-Market (RTM) solution tailored to evolving business needs.",
+      "SalesFusion is committed to delivering next-generation Route-to-Market IT platforms with a strong focus on customer success and long-term growth.",
+      "SalesFusion empowers sales and distribution teams with state-of-the-art IT automation systems that drive productivity and visibility.",
+      "With SalesFusion’s solutions, customers achieve significant business benefits through end-to-end automation of the after-sales value chain, powered by advanced and reliable technology.",
+    ],
+  },
+  experience: {
+    title: "More than 15 Years of Experience",
+    subtitle:
+      "We work with ambitious industry leaders who are driven by success and partner with them to achieve exceptional and measurable outcomes.",
+    stats: [
+      {
+        value: "100K",
+        label: "Retail Outlets Covered",
+        icon: Store,
+      },
+      {
+        value: "55K+",
+        label: "Towns & Cities Reached",
+        icon: MapPinned,
+      },
+      {
+        value: "₹26,471 Cr",
+        label: "Brand Sales Revenue Managed",
+        icon: Database,
+      },
+      {
+        value: "726K+",
+        label: "Daily Transactions Processed",
+        icon: TrendingUp,
+      },
+    ],
+  },
+  team: {
+    headingPrefix: "Our",
+    highlightText: "Team",
+    members: [
+      {
+        name: "Deepak Sah",
+        role: "Founder & CEO",
+        imageSrc: "/images/team/deepaksir.jpg",
+      },
+      {
+        name: "Sachin Sah",
+        role: "Founder & CTO",
+        imageSrc: "/images/team/sachinsir.png",
+      },
+      {
+        name: "Arjun Sah",
+        role: "Founder & COO",
+        imageSrc: "/images/team/arjunsir.png",
+      },
+    ],
   },
 };
