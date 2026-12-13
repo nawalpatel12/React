@@ -10,7 +10,7 @@ export default function BrandBuddyHeroSection({
   buttonText = "BOOK A DEMO",
   onBookDemo,
   buttonHref = "/book-demo",
-  imageSrc = "/images/custommobile.jpeg",
+  imageSrc = "/custommobile.webp",
   imageAlt = "BrandBuddy App Interface",
 }) {
   return (

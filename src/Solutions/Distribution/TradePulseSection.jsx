@@ -26,7 +26,7 @@ export default function TradePulseSection() {
           {/* Right Column: TradePulse Visual */}
           <div className="relative w-full lg:h-full">
             <img
-              src="/tradepulse.png"
+              src="/tradepulse.webp"
               alt="TradePulse distribution management"
               loading="lazy"
               width="1264"

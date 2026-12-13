@@ -75,13 +75,13 @@ export default function OtherServicesSection() {
                   </div>
 
                   {/* Title */}
-                  <h2 className="flex items-center text-lg font-bold text-slate-900 transition-colors group-hover:text-(--primary,#3895d3) sm:mb-4">
+                  <h2 className="flex items-center text-xl font-bold text-slate-900 transition-colors group-hover:text-(--primary,#3895d3) sm:mb-4">
                     {service.title}
                   </h2>
                 </div>
 
                 {/* Description */}
-                <p className="mb-3 grow text-sm leading-relaxed text-slate-500 sm:mb-8">
+                <p className="mb-3 grow text-sm text-slate-500 sm:mb-8">
                   {service.description}
                 </p>
               </div>

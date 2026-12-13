@@ -34,7 +34,8 @@ export default function SalesCoreFunctionalitySection({
 
         {/* Split Content Card */}
         <div className="group relative">
-          <div className="grid min-h-125 grid-cols-1 lg:grid-cols-2">
+          <div className="grid min-h-1
+          25 grid-cols-1 lg:grid-cols-2">
             {/* Left Column: Feature List */}
             <div className="flex flex-col justify-center rounded-t-3xl bg-white p-4 sm:p-8 lg:rounded-3xl">
               <span className="mb-4 text-sm font-bold tracking-widest text-(--primary,#3895d3) uppercase">

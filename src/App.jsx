@@ -25,6 +25,8 @@ import {
   SALES_TEAM_PAGE_DATA,
   RETAIL_PARTNER_PAGE_DATA,
   RURAL_DEVELOPMENT_PAGE_DATA,
+  ASSETS_TRACKING_PAGE_DATA,
+  AI_AND_INTELLIGENTS_PAGE_DATA,
 } from "./data/solutionPagesDataSection";
 import BrandBuddyHeroSection from "./Solutions/Brand/BrandBuddyHeroSection";
 import BrandBuddyWorkflowSection from "./Solutions/Brand/BrandBuddyWorkflowSection";
@@ -40,7 +42,12 @@ function PageLayout({ children, className = "" }) {
   );
 }
 
-function SolutionPageTemplate({ data, featureOverrides = {} }) {
+function SolutionPageTemplate({
+  data,
+  featureOverrides = {},
+  advantageOverrides = {},
+  capabilityOverrides = {},
+}) {
   return (
     <PageLayout>
       <SalesTeamHeroSection {...data.hero} />
@@ -48,8 +55,14 @@ function SolutionPageTemplate({ data, featureOverrides = {} }) {
         {...data.coreFunctionality}
         featureOverrides={featureOverrides}
       />
-      <ContentCapabilitiesSection />
-      <CoreAdvantagesSection />
+      <ContentCapabilitiesSection
+        {...data.contentCapabilities}
+        capabilityOverrides={capabilityOverrides}
+      />
+      <CoreAdvantagesSection
+        {...data.coreAdvantages}
+        advantageOverrides={advantageOverrides}
+      />
       <RelatedBlogsSection />
       <OtherServicesSection />
       <Banner />
@@ -61,6 +74,8 @@ const SOLUTION_ROUTES = {
   "/sales-team-automation": {
     data: SALES_TEAM_PAGE_DATA,
     featureOverrides: {},
+    advantageOverrides: {},
+    capabilityOverrides: {},
   },
   "/retail-partner-app": {
     data: RETAIL_PARTNER_PAGE_DATA,
@@ -70,15 +85,41 @@ const SOLUTION_ROUTES = {
           "Capture distributor and retail orders faster with real-time stock checks, scheme eligibility, and instant invoice sync.",
       },
     },
+    advantageOverrides: {},
+    capabilityOverrides: {},
   },
   "/rural-distribution-management": {
     data: RURAL_DEVELOPMENT_PAGE_DATA,
     featureOverrides: {},
+    advantageOverrides: {},
+    capabilityOverrides: {},
+  },
+  "/asset-tracking-system": {
+    data: ASSETS_TRACKING_PAGE_DATA,
+    featureOverrides: {},
+    advantageOverrides: {},
+    capabilityOverrides: {},
+  },
+  "/ai-and-data-intelligence": {
+    data: AI_AND_INTELLIGENTS_PAGE_DATA,
+    featureOverrides: {},
+    advantageOverrides: {},
+    capabilityOverrides: {},
   },
 };
 
+function normalizePathname(rawPathname) {
+  if (!rawPathname || rawPathname === "/") {
+    return "/";
+  }
+  const trimmed = rawPathname.endsWith("/")
+    ? rawPathname.slice(0, -1)
+    : rawPathname;
+  return trimmed.toLowerCase();
+}
+
 export default function App() {
-  const pathname = window.location.pathname;
+  const pathname = normalizePathname(window.location.pathname);
   const solutionConfig = SOLUTION_ROUTES[pathname];
 
   if (solutionConfig) {
@@ -86,6 +127,8 @@ export default function App() {
       <SolutionPageTemplate
         data={solutionConfig.data}
         featureOverrides={solutionConfig.featureOverrides}
+        advantageOverrides={solutionConfig.advantageOverrides}
+        capabilityOverrides={solutionConfig.capabilityOverrides}
       />
     );
   }
@@ -118,7 +161,11 @@ export default function App() {
       <PageLayout>
         <BrandBuddyHeroSection />
         <BrandBuddyValueSection />
+        <BrandBuddyFeaturesSection />
         <BrandBuddyWorkflowSection />
+        <EmpowerSection />
+        <WhyChooseSection />
+        <FaqSection />
         <Banner />
       </PageLayout>
     );

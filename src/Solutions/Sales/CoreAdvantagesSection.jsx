@@ -1,64 +1,22 @@
-// src/Solutions/CoreAdvantagesSection.jsx
+// src/Solutions/Sales/CoreAdvantagesSection.jsx
 import React from "react";
 import {
-  Zap,
-  SlidersHorizontal,
-  ShieldHalf,
-  Maximize2,
-  Plug,
-} from "lucide-react";
-
-const ADVANTAGES = [
-  {
-    title: "Speed",
-    description: "Extremely fast; prototypes can be launched in hours or days.",
-    icon: Zap,
-    borderColor: "border-blue-100",
-    iconWrapper: "bg-blue-50 text-[var(--primary,#3895d3)]",
-    dotColor: "bg-[var(--primary,#3895d3)]",
-  },
-  {
-    title: "Flexibility",
-    description: "Limited to the platform’s pre-built templates and logic.",
-    icon: SlidersHorizontal,
-    borderColor: "border-emerald-100",
-    iconWrapper: "bg-emerald-50 text-emerald-600",
-    dotColor: "bg-emerald-600",
-  },
-  {
-    title: "Security",
-    description:
-      "Reliability depends on the vendor’s global security standards.",
-    icon: ShieldHalf,
-    borderColor: "border-purple-100",
-    iconWrapper: "bg-purple-50 text-purple-600",
-    dotColor: "bg-purple-600",
-  },
-  {
-    title: "Scalability",
-    description: "May face performance bottlenecks as user volume grows.",
-    icon: Maximize2,
-    borderColor: "border-orange-100",
-    iconWrapper: "bg-orange-50 text-orange-600",
-    dotColor: "bg-orange-600",
-  },
-  {
-    title: "Integration",
-    description:
-      "Best for standard tools like Slack and Gmail via pre-built connectors.",
-    icon: Plug,
-    borderColor: "border-amber-100",
-    iconWrapper: "bg-amber-50 text-amber-600",
-    dotColor: "bg-amber-600",
-  },
-];
+  DEFAULT_CORE_ADVANTAGES,
+  applyFeatureOverrides,
+} from "../../data/solutionPagesDataSection";
 
 export default function CoreAdvantagesSection({
   eyebrow = "Core Advantages",
   title = "Unlocking Growth Potential",
-  subtitle = 'In 2025, businesses must choose between visual "no-code" builders and traditional "custom code" development based on their complexity needs.',
-  advantages = ADVANTAGES,
+  subtitle = "Choose the right automation setup to match team size, workflow complexity, and growth speed.",
+  advantages = DEFAULT_CORE_ADVANTAGES,
+  advantageOverrides = {},
 }) {
+  const resolvedAdvantages = applyFeatureOverrides(
+    advantages,
+    advantageOverrides
+  );
+
   return (
     <section className="w-full bg-slate-50 px-3 py-5 sm:px-6 sm:py-10 md:py-20 lg:px-8">
       <div className="mx-auto max-w-7xl sm:px-4">
@@ -77,7 +35,7 @@ export default function CoreAdvantagesSection({
 
         {/* Cards Grid */}
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
-          {advantages.map((item) => {
+          {resolvedAdvantages.map((item) => {
             const IconComponent = item.icon;
             return (
               <div
@@ -90,7 +48,7 @@ export default function CoreAdvantagesSection({
                   <IconComponent className="h-6 w-6" aria-hidden="true" />
                 </div>
 
-                <h3 className="mb-3 text-lg font-bold leading-snug text-slate-900 sm:text-xl">
+                <h3 className="mb-3 text-lg leading-snug font-bold text-slate-900 sm:text-xl">
                   {item.title}
                 </h3>
 
