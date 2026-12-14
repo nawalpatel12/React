@@ -42,7 +42,7 @@ function DesktopDropdown({ title, items }) {
               href={item.href}
               className="flex items-center justify-between px-6 py-3 hover:bg-blue-50 transition-colors group/item"
             >
-              <span className="text-sm font-medium text-gray-700 group-hover/item:text-sky-600">
+              <span className="text-sm  text-gray-800 group-hover/item:text-sky-600">
                 {item.label}
               </span>
             </a>

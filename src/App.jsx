@@ -41,6 +41,7 @@ import WhySalesfusion from "./About_Us/Career/WhySalesfusion";
 import OpenPositionsSection from "./About_Us/Career/OpenPositionsSection";
 import Contact from "./About_Us/ContactUs/Contact"
 import FormSection from "./About_Us/ContactUs/FormSection";
+import PartnerHero from "./About_Us/Partners/PartnerHero";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -151,6 +152,15 @@ export default function App() {
         <AboutExperienceSection {...ABOUT_US_PAGE_DATA.experience} />
         <AboutTeamSection {...ABOUT_US_PAGE_DATA.team} />
         <RelatedBlogsSection /> 
+        <Banner />
+      </PageLayout>
+    );
+  }
+
+  if (pathname === '/partner') {
+    return (
+      <PageLayout>
+        <PartnerHero />
         <Banner />
       </PageLayout>
     );

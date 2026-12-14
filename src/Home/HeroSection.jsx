@@ -2,7 +2,7 @@ import React from "react";
 
 function HeroSection() {
   return (
-    <section className="relative overflow-hidden font-sans-serif bg-linear-to-br from-[#0b3c66] via-[#0e4a7b] to-[#0b3c66] py-5 sm:py-10">
+    <section className="relative overflow-hidden font-sans bg-linear-to-br from-[#0b3c66] via-[#0e4a7b] to-[#0b3c66] py-5 sm:py-10">
       {/* Background Decorations */}
       <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-blue-500/30 blur-3xl"></div>
 

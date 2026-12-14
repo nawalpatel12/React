@@ -10,14 +10,14 @@ const FormSection = () => {
         {/* LEFT SIDE - FORM */}
         <form className="w-full rounded-xl bg-white p-5 sm:p-8 md:p-10">
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-7 gap-y-7">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-5">
 
             <div>
               <h3 className="font-semibold text-gray-700 mb-2">
                 First Name <span className="text-red-500">*</span>
               </h3>
               <input type="text" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -26,7 +26,7 @@ const FormSection = () => {
                 Last Name
               </h3>
               <input type="text"
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -35,7 +35,7 @@ const FormSection = () => {
                 Company Name <span className="text-red-500">*</span>
               </h3>
               <input type="text" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -44,7 +44,7 @@ const FormSection = () => {
                 Phone Number <span className="text-red-500">*</span>
               </h3>
               <input type="tel" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -53,7 +53,7 @@ const FormSection = () => {
                 City
               </h3>
               <input type="text"
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -62,7 +62,7 @@ const FormSection = () => {
                 Email <span className="text-red-500">*</span>
               </h3>
               <input type="email" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-4 outline-none focus:border-sky-500"
+                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
               />
             </div>
 
@@ -120,7 +120,7 @@ const FormSection = () => {
             <textarea
               required
               rows="5"
-              className="w-full rounded-lg border border-gray-400 bg-gray-50 p-3 outline-none focus:border-sky-500 resize-y"
+              className="w-full rounded-lg border border-gray-400 bg-gray-50  outline-none focus:border-sky-500 resize-y"
             ></textarea>
 
           </div>
@@ -129,9 +129,9 @@ const FormSection = () => {
           <div className="mt-6">
             <button
               type="submit"
-              className="rounded-md bg-blue-600 px-10 py-3 font-semibold text-white transition hover:bg-blue-700"
+              className="rounded-md bg-red-500 px-10 py-3 font-semibold text-white transition hover:bg-red-700"
             >
-              Submit
+              Submit Form
             </button>
           </div>
 

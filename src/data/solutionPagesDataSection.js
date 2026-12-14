@@ -790,9 +790,72 @@ export const CAREER_PAGE_DATA = {
       href: "/ai-and-data-intelligence",
     },
   ],
+  Vales :[
+    {
+    id: 1,
+    title: "Senior Node.js Developer",
+    postedDate: "15 Jan, 2026",
+    href: "/career/senior-nodejs-developer",
+  },
+  {
+    id: 2,
+    title: "Junior Backend Developer",
+    postedDate: "15 Jan, 2026",
+    href: "/career/junior-backend-developer",
+  },
+  {
+    id: 3,
+    title: "Senior React Developer",
+    postedDate: "15 Jan, 2026",
+    href: "/career/senior-react-developer",
+  },
+  {
+    id: 4,
+    title: "Junior React Developer",
+    postedDate: "15 Jan, 2026",
+    href: "/career/junior-react-developer",
+  },
+  {
+    id: 5,
+    title: "Enterprise Sales Manager – SaaS",
+    postedDate: "15 Jan, 2026",
+    href: "/career/enterprise-sales-manager-saas",
+  },
+  {
+    id: 6,
+    title: "Operations & Admin Executive",
+    postedDate: "15 Jan, 2026",
+    href: "/career/operations-admin-executive",
+  },
+  {
+    id: 7,
+    title: "Data Analyst – BI & Reporting",
+    postedDate: "15 Jan, 2026",
+    href: "/career/data-analyst-bi-reporting",
+  },
+  {
+    id: 8,
+    title: "QA Engineer (Manual & Automation)",
+    postedDate: "15 Jan, 2026",
+    href: "/career/qa-engineer-manual-automation",
+  },
+  {
+    id: 9,
+    title: "Customer Care Executive (Manual & Automation)",
+    postedDate: "25 Jan, 2026",
+    href: "/career/customer-care-executive-manual-automation",
+  },
+  ],
 };
 
 export const CONTACT_US_PAGE_DATA = {
+ hero: {
+    title: "We’re Here to Help Your Business Grow.",
+    subtitle: "Get in touch with our team to discuss your sales and distribution needs.",
+  },
+};
+
+export const PARTNER_PAGE_DATA = {
  hero: {
     title: "We’re Here to Help Your Business Grow.",
     subtitle: "Get in touch with our team to discuss your sales and distribution needs.",
