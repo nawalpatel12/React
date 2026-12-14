@@ -20,7 +20,6 @@ import {
   BrainCircuit,
   RefreshCcw,
   LayoutDashboard,
-  Route,
   Network,
   UserRoundCheck,
   Timer,
@@ -744,5 +743,58 @@ export const ABOUT_US_PAGE_DATA = {
         imageSrc: "/images/team/arjunsir.png",
       },
     ],
+  },
+};
+
+export const CAREER_PAGE_DATA = {
+  hero: {
+    title: "Believe in your vision. We believe in your success.",
+    subtitle: "SalesFusion is home to top talent in software and operations.",
+    buttonText: "join a team",
+    buttonHref: "/book-demo",
+  },
+  features: [
+    {
+      title: "Unique Brand",
+      description:
+        "We have been in this space for the last 25+ years and effectively handling the Distribution domain with global brands.",
+      icon: "/partner.webp",
+      href: "/retail-partner-app",
+    },
+    {
+      title: "Employer of Choice",
+      description:
+        "We are known for equal opportunities and employee-centric policies.",
+      icon: "/asset.webp",
+      href: "/asset-tracking-system",
+    },
+    {
+      title: "Loyal Customers",
+      description:
+        "We have been providing end-to-end management for the distribution chains for a number of happy global customers.",
+      icon: "/rural.webp",
+      href: "/rural-distribution-management",
+    },
+    {
+      title: "State-of-the-art Solutions",
+      description:
+        "We have always adopted the newest technology trends in the domain and digital space and delivered the best solutions to the customers.",
+      icon: "/ai.webp",
+      href: "/ai-and-data-intelligence",
+    },
+    {
+      title: "One Stop Solution",
+      description:
+        "HEERA provides an ability to the customer to be taken care of for their plethora of requirements across the business value chain.",
+      icon: "/ai.webp",
+      href: "/ai-and-data-intelligence",
+    },
+  ],
+};
+
+export const CONTACT_US_PAGE_DATA = {
+ hero: {
+    title: "We’re Here to Help Your Business Grow.",
+    subtitle: "Get in touch with our team to discuss your sales and distribution needs.",
   },
 };

@@ -36,6 +36,11 @@ import AboutUsHeroSection from "./About_Us/About/AboutUsHeroSection";
 import AboutOverviewSection from "./About_Us/About/AboutOverviewSection";
 import AboutExperienceSection from "./About_Us/About/AboutExperienceSection";
 import AboutTeamSection from "./About_Us/About/AboutTeamSection";
+import CareerSection from "./About_Us/Career/CareerSection";
+import WhySalesfusion from "./About_Us/Career/WhySalesfusion";
+import OpenPositionsSection from "./About_Us/Career/OpenPositionsSection";
+import Contact from "./About_Us/ContactUs/Contact"
+import FormSection from "./About_Us/ContactUs/FormSection";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -146,6 +151,27 @@ export default function App() {
         <AboutExperienceSection {...ABOUT_US_PAGE_DATA.experience} />
         <AboutTeamSection {...ABOUT_US_PAGE_DATA.team} />
         <RelatedBlogsSection /> 
+        <Banner />
+      </PageLayout>
+    );
+  }
+
+  if (pathname === '/contact-us'){
+    return (
+      <PageLayout>
+        <Contact />
+        <FormSection />
+        <Banner />
+      </PageLayout>
+    );
+  }
+
+  if (pathname=== '/career') {
+    return (
+      <PageLayout>
+        <CareerSection />
+        <WhySalesfusion />
+        <OpenPositionsSection />
         <Banner />
       </PageLayout>
     );
