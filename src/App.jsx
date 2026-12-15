@@ -42,6 +42,11 @@ import OpenPositionsSection from "./About_Us/Career/OpenPositionsSection";
 import Contact from "./About_Us/ContactUs/Contact"
 import FormSection from "./About_Us/ContactUs/FormSection";
 import PartnerHero from "./About_Us/Partners/PartnerHero";
+import OurCommitment from "./About_Us/Partners/OurCommitment";
+import OnboardingJourneySection from "./About_Us/Partners/OnboardingJourneySection";
+import Benefits from "./About_Us/Partners/OnboardingBenefitsSection";
+import OnboardingPillarsSection from "./About_Us/Partners/OnboardingPillarsSection";
+import OnboardingBenefitsSection from "./About_Us/Partners/OnboardingBenefitsSection";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -161,6 +166,10 @@ export default function App() {
     return (
       <PageLayout>
         <PartnerHero />
+        <OurCommitment />
+        <OnboardingJourneySection />
+         <OnboardingPillarsSection />
+        <OnboardingBenefitsSection />
         <Banner />
       </PageLayout>
     );

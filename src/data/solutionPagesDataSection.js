@@ -861,3 +861,128 @@ export const PARTNER_PAGE_DATA = {
     subtitle: "Get in touch with our team to discuss your sales and distribution needs.",
   },
 };
+
+export const ONBOARDING_MILESTONES = [
+  {
+    duration: "30 Days",
+    bannerWidth: "w-[80%] sm:w-[35%] lg:w-[20%]",
+    columns: [
+      {
+        heading: "Sales activities",
+        items: [
+          "Business plan for the current year",
+          "Share partner profiling",
+        ],
+      },
+      {
+        heading: "Portal",
+        items: [
+          "User creation and persona",
+          "Access to MyPortal",
+          "Operations training",
+        ],
+      },
+      {
+        heading: "Initial enablement",
+        items: [
+          "Sales workshop",
+          "Pre-sales workshop",
+          "Order Lab and Demo kit",
+        ],
+      },
+      {
+        heading: "Kick-off meeting",
+        items: [
+          "Team alignment",
+          "Onboarding plan preparation and signature (includes marketing plan)",
+        ],
+      },
+    ],
+  },
+  {
+    duration: "60 Days",
+    bannerWidth: "w-[80%] sm:w-[40%]",
+    columns: [
+      {
+        heading: "Sales activities",
+        items: [
+          "Engage in first sales opportunities",
+          "Joint account planning",
+        ],
+      },
+      {
+        heading: "Marketing activities",
+        items: ["Execute first marketing (lead generation) campaign"],
+      },
+      {
+        heading: "Training and certification",
+        items: [
+          "Sales certified",
+          "Pre-sales certified",
+          "1st level of post-sales (ACFE) certified",
+        ],
+      },
+      {
+        heading: "1st Review with CSM",
+        items: ["Review 30 days actions"],
+      },
+    ],
+  },
+  {
+    duration: "90 Days",
+    bannerWidth: "w-[80%] sm:w-[60%]",
+    columns: [
+      {
+        heading: "Sales activities",
+        items: ["Collaborative selling", "Celebrate first wins"],
+      },
+      {
+        heading: "Marketing activities",
+        items: [
+          "1st joint blitz days",
+          "Sales incentive launched",
+          "Customer event",
+        ],
+      },
+      {
+        heading: "Post-sales enablement",
+        items: ["Lab and Demo hands-on"],
+      },
+      {
+        heading: "2nd Review with CSM",
+        items: [
+          "Review KPIs (pipeline and revenue achievement)",
+          "Check accreditation",
+        ],
+      },
+    ],
+  },
+  {
+    duration: "6 Months",
+    bannerWidth: "w-[80%]",
+    columns: [
+      {
+        heading: "Sales activities",
+        items: [
+          "Collaborative selling",
+          "Sales and pre-sales able to sell autonomously",
+        ],
+      },
+      {
+        heading: "Training and Certification",
+        items: ["2nd level of post-sales (ACSE) certified"],
+      },
+      {
+        heading: "Marketing activities",
+        items: [
+          "2nd joint blitz days",
+          "Second wave of marketing campaigns",
+        ],
+      },
+      {
+        heading: "3rd Review with CSM",
+        items: ["Review KPIs (pipeline and revenue achievement)"],
+      },
+    ],
+  },
+];
