@@ -1,4 +1,3 @@
-// src/App.jsx
 import Navbar from "./Components/Common/Navbar";
 import HeroSection from "./Home/HeroSection";
 import TrustedSection from "./Home/TrustedSection";

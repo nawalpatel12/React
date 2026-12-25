@@ -70,7 +70,7 @@ const Distribution = ({
       reasons: [],
     },
     "ai-intelligence": {
-      title: "AI and Data Intelligence for Distributor Management",
+      title: "Distributor Management involves planning, monitoring, and optimizing the flow of",
       image: "/aianddata.webp",
       sections: AI_INTELLIGENCE_SECTIONS,
       reasons: [],
@@ -101,7 +101,7 @@ const Distribution = ({
     <div className="container mx-auto py-5 sm:px-6 md:flex md:gap-5">
       <aside className="relative w-full px-3 md:w-72 md:shrink-0">
         <div className="flex items-center justify-between md:justify-start md:gap-5">
-          <h2 className="text-xl font-bold text-slate-900">Categories</h2>
+          <h2 className="text-3xl font-bold text-slate-900">Categories</h2>
           <button
             type="button"
             aria-label="Toggle categories"
@@ -130,7 +130,7 @@ const Distribution = ({
                 <button
                   type="button"
                   onClick={() => handleCategorySelect(cat.slug)}
-                  className={`inline-block w-full cursor-pointer px-3 py-2 text-start text-sm font-medium transition-colors ${
+                  className={`inline-block w-full cursor-pointer px-3 py-2 text-start text-md font-medium transition-colors ${
                     isActive
                       ? "bg-(--primary,#3895d3) text-white"
                       : "text-black hover:bg-(--primary,#3895d3) hover:text-white"
@@ -144,20 +144,20 @@ const Distribution = ({
         </nav>
       </aside>
 
-      <main className="mt-6 flex-1 px-1 sm:px-3 md:mt-0">
+      <main className="mt-10 flex-1 px-0 sm:px-5 md:mt-4">
         <article className="text-slate-700">
-          <h1 className="mb-4 text-center text-2xl font-bold text-slate-900 sm:mb-8 sm:text-3xl">
+          <h1 className="mb-2 text-start text-2xl font-bold text-slate-900 sm:mb-6 sm:text-3xl">
             {displayTitle}
           </h1>
 
           {displayImage && (
-            <div className="mb-6 h-44 w-full object-cover overflow-hidden rounded-lg bg-gray-100 sm:h-64">
+            <div className="mb-6 h-48 w-full object-cover overflow-hidden rounded-xl bg-gray-100 sm:h-75">
               <img
                 src={displayImage}
                 alt={displayTitle}
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-fill"
               />
             </div>
           )}
@@ -194,7 +194,7 @@ const Distribution = ({
                 <h3 className="py-2 text-base font-bold text-slate-900 sm:text-lg">
                   {reason.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+                <p className="text-sm leading-relaxed text-slate-900 sm:text-base">
                   {reason.description}
                 </p>
               </section>

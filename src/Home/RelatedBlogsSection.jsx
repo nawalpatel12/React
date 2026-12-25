@@ -7,7 +7,7 @@ const blogsData = [
     description:
       'Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.',
     image: '/aianddata.webp',
-    link: '/ai-and-data-intelligence',
+    link: '/article/1',
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const blogsData = [
     description:
       'In the dynamic landscape of Consumer Packaged Goods (CPG) companies, having a robust DMS is crucial for scaling and efficiency.',
     image: '/assetmanagement.webp',
-    link: '/asset-tracking-system',
+    link: '/article/2',
   },
   {
     id: 3,
@@ -23,7 +23,7 @@ const blogsData = [
     description:
       'Explore our comprehensive guide to Distribution Management Systems (DMS), covering features, benefits, and implementation strategies.',
     image: '/distributerplateform.webp',
-    link: '/distributor-operations-platform',
+    link: '/article/3',
   },
   {
     id: 4,
@@ -31,7 +31,7 @@ const blogsData = [
     description:
       'Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.',
     image: '/retailerpartnerapp.webp',
-    link: '/retail-partner-app',
+    link: '/article/4',
   },
 ];
 

@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Autoplay } from "swiper/modules";
+import { Pagination } from "swiper/modules";
 import {
   Award,
   Zap,
@@ -98,15 +98,14 @@ export default function WhyChooseSection() {
 
         {/* Swiper Slider */}
         <Swiper
-          modules={[Pagination, Autoplay]}
+          modules={[Pagination]}
           spaceBetween={24}
           slidesPerView={1}
-          autoplay={{ delay: 4000, disableOnInteraction: false }}
           pagination={{ clickable: true, dynamicBullets: true }}
           breakpoints={{
             640: { slidesPerView: 2, spaceBetween: 24 },
-            1024: { slidesPerView: 3, spaceBetween: 30 },
-            1280: { slidesPerView: 4, spaceBetween: 30 },
+            1024: { slidesPerView: 2, spaceBetween: 30 },
+            1280: { slidesPerView: 3, spaceBetween: 30 },
           }}
           className="customer-swiper pb-14!"
         >

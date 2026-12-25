@@ -1,7 +1,8 @@
 
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import DemoRequestModal from '../../About_Us/ContactUs/DemoRequestModal';
 
 const navMenus = {
   solution: [
@@ -35,10 +36,10 @@ function DesktopDropdown({ title, items }) {
       >
         <span>{title}</span>
 
-        <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180 text-sky-600" />
+        <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180" />
       </button>
 
-      <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-b-lg border-t-2 border-sky-500 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 z-50">
+      <div className="invisible absolute top-full left-0 z-50 w-64 -translate-y-2 transform rounded-b-lg border-t-2 border-sky-500 bg-white opacity-0 shadow-xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
         <div className="py-2">
           {items.map((item) => (
             <Link
@@ -58,33 +59,40 @@ function DesktopDropdown({ title, items }) {
 }
 
 // Mobile Dropdown
-function MobileDropdown({ title, items }) {
+function MobileDropdown({ title, items, onNavigate }) {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
-    <div className="relative group flex flex-col my-2">
+    <div className="flex flex-col py-1">
       <button
         type="button"
-        className="flex items-center gap-1 text-gray-800 hover:text-sky-600 font-medium text-sm focus:outline-none"
+        onClick={() => setIsOpen((open) => !open)}
+        aria-expanded={isOpen}
+        className="flex w-full items-center justify-between gap-2 py-2 text-start text-sm font-medium text-gray-800 hover:text-sky-600 focus:outline-none"
       >
         <span>{title}</span>
 
-        <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180 text-sky-600" />
+        <ChevronDown
+          className={`h-4 w-4 text-sky-600 transition-transform duration-200 ${
+            isOpen ? "rotate-180" : ""
+          }`}
+        />
       </button>
 
-      <div className="hidden group-hover:block bg-white shadow-lg rounded-b-lg border-t-2 border-sky-600 mt-2 z-50">
-        <div className="py-2">
+      {isOpen && (
+        <div className="mt-1 rounded-md border-l-2 border-sky-600 bg-slate-50 py-1">
           {items.map((item) => (
             <Link
               key={item.label}
               to={item.href}
-              className="flex items-center justify-between px-4 py-2.5 hover:bg-blue-50 transition-colors"
+              onClick={onNavigate}
+              className="flex items-center px-4 py-2.5 text-sm text-gray-700 transition-colors hover:bg-blue-50 hover:text-sky-700"
             >
-              <span className="text-sm font-medium text-gray-700 hover:text-sky-700">
-                {item.label}
-              </span>
+              {item.label}
             </Link>
           ))}
         </div>
-      </div>
+      )}
     </div>
   );
 }
@@ -92,14 +100,15 @@ function MobileDropdown({ title, items }) {
 // Main Navbar
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [demoModalOpen, setDemoModalOpen] = useState(false);
+  const closeDemoModal = useCallback(() => setDemoModalOpen(false), []);
 
   return (
-    <header className="w-full bg-white shadow-xs sticky font-sans top-0 z-50">
-
-      <div className="mx-auto px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 w-full bg-white font-sans shadow-xs">
+      <div className="mx-auto max-w-screen-2xl px-4 sm:px-6 lg:px-8">
 
         {/* Main Navbar Container */}
-        <div className="flex items-center justify-between h-16 sm:h-20">
+        <div className="flex h-16 items-center justify-between gap-4 sm:h-20">
 
           {/* Logo & Subtitle */}
           <div className="shrink-0 flex items-center gap-2">
@@ -119,9 +128,8 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex flex-1 items-center ">
-
-            <nav className="ml-105 flex items-center gap-2 lg:gap-8">
+          <div className="hidden min-w-0 flex-1 ml-50 items-center justify-center gap-4 lg:flex xl:gap-8">
+            <nav className="flex min-w-0 items-center gap-3 xl:gap-8">
 
               <Link
                 to="/"
@@ -139,20 +147,21 @@ export default function Navbar() {
             </nav>
 
             {/* Desktop Action Buttons */}
-            <div className="flex items-center ml-9 gap-4">
+            <div className="flex shrink-0 items-center gap-2 xl:gap-4">
 
-              <Link
-                to="/contact-us"
-                className="bg-[#DDEFFF] hover:bg-[#cbe6fe] text-sky-600 font-bold text-sm px-2 lg:px-6 py-3 rounded-sm transition-colors uppercase tracking-wide cursor-pointer"
+              <button
+                type="button"
+                onClick={() => setDemoModalOpen(true)}
+                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold uppercase tracking-wide text-sky-600 transition-colors hover:bg-[#cbe6fe] xl:px-6"
               >
                 Book a Demo
-              </Link>
+              </button>
 
               <a
                 href="https://user.salesfusion.online/login"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-[#DDEFFF] hover:bg-[#cbe6fe] text-sky-600 font-bold text-sm px-2 lg:px-6 py-3 rounded-sm transition-colors tracking-wide"
+                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold tracking-wide text-sky-600 transition-colors hover:bg-[#cbe6fe] xl:px-6"
               >
                 Log In
               </a>
@@ -161,11 +170,11 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Hamburger Button - RIGHT SIDE */}
-          <div className="md:hidden flex items-center ml-auto">
+          <div className="ml-auto flex items-center lg:hidden">
 
             <button
               type="button"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              onClick={() => setMobileMenuOpen((open) => !open)}
               className="text-gray-700 hover:text-sky-600 focus:outline-none p-2 cursor-pointer"
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileMenuOpen}
@@ -182,12 +191,23 @@ export default function Navbar() {
         </div>
       </div>
 
+      {mobileMenuOpen && (
+        <button
+          type="button"
+          aria-label="Close menu"
+          onClick={() => setMobileMenuOpen(false)}
+          className="fixed inset-x-0 bottom-0 top-16 z-40 bg-slate-950/30 sm:top-20 lg:hidden"
+        />
+      )}
+
       {/* Mobile Drawer */}
       <div
-        className={`fixed top-16 left-0 w-72 max-w-[85vw] bg-white shadow-xl z-50 transform transition-all duration-300 ease-in-out md:hidden ${
+        aria-hidden={!mobileMenuOpen}
+        inert={!mobileMenuOpen}
+        className={`fixed left-0 top-16 z-50 max-h-[calc(100dvh-4rem)] w-80 max-w-[calc(100vw-1rem)] overflow-y-auto bg-white shadow-xl transition-transform duration-300 ease-in-out sm:top-20 sm:max-h-[calc(100dvh-5rem)] lg:hidden ${
           mobileMenuOpen
-            ? 'opacity-100 translate-x-0 pointer-events-auto'
-            : 'opacity-0 -translate-x-full pointer-events-none'
+            ? 'translate-x-0 pointer-events-auto'
+            : '-translate-x-full pointer-events-none'
         }`}
       >
 
@@ -203,24 +223,39 @@ export default function Navbar() {
               Home
             </Link>
 
-            <MobileDropdown title="Solution" items={navMenus.solution} />
+            <MobileDropdown
+              title="Solution"
+              items={navMenus.solution}
+              onNavigate={() => setMobileMenuOpen(false)}
+            />
 
-            <MobileDropdown title="Resources" items={navMenus.resources} />
+            <MobileDropdown
+              title="Resources"
+              items={navMenus.resources}
+              onNavigate={() => setMobileMenuOpen(false)}
+            />
 
-            <MobileDropdown title="About Us" items={navMenus.about} />
+            <MobileDropdown
+              title="About Us"
+              items={navMenus.about}
+              onNavigate={() => setMobileMenuOpen(false)}
+            />
 
           </nav>
 
           {/* Mobile Action Buttons */}
           <div className="flex flex-col gap-3 pt-2 border-t border-gray-100">
 
-            <Link
-              to="/contact-us"
-              onClick={() => setMobileMenuOpen(false)}
+            <button
+              type="button"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                setDemoModalOpen(true);
+              }}
               className="w-full bg-[#DDEFFF] hover:bg-[#cbe6fe] text-sky-600 font-bold text-sm px-4 py-3 rounded-sm transition-colors uppercase tracking-wide"
             >
               Book a Demo
-            </Link>
+            </button>
 
             <a
               href="https://user.salesfusion.online/login"
@@ -235,6 +270,10 @@ export default function Navbar() {
         </div>
       </div>
 
+      <DemoRequestModal
+        isOpen={demoModalOpen}
+        onClose={closeDemoModal}
+      />
     </header>
   );
 }

@@ -1,5 +1,6 @@
 
 import { MapPin, Phone, Mail } from "lucide-react";
+import DemoRequestForm from "./DemoRequestForm";
 
 const FormSection = () => {
   return (
@@ -7,136 +8,7 @@ const FormSection = () => {
 
       <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
 
-        {/* LEFT SIDE - FORM */}
-        <form className="w-full rounded-xl bg-white p-5 sm:p-8 md:p-10">
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-5">
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                First Name <span className="text-red-500">*</span>
-              </h3>
-              <input type="text" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                Last Name
-              </h3>
-              <input type="text"
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                Company Name <span className="text-red-500">*</span>
-              </h3>
-              <input type="text" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                Phone Number <span className="text-red-500">*</span>
-              </h3>
-              <input type="tel" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                City
-              </h3>
-              <input type="text"
-                className="w-full rounded-lg border border-gray-300 bg-gray-50px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-            <div>
-              <h3 className="font-semibold text-gray-700 mb-2">
-                Email <span className="text-red-500">*</span>
-              </h3>
-              <input type="email" required
-                className="w-full rounded-lg border border-gray-300 bg-gray-50 px-2.5 py-3 outline-none focus:border-sky-500"
-              />
-            </div>
-
-          </div>
-
-          {/* SOLUTIONS */}
-          <div className="mt-8">
-
-            <h3 className="font-semibold text-gray-700 mb-5">
-              Which solution are you interested in? *
-            </h3>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5">
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                DMS
-              </label>
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                Sales Force Automation
-              </label>
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                Retailer Application
-              </label>
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                Rural DMS
-              </label>
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                Asset Management
-              </label>
-
-              <label className="flex items-center gap-2">
-                <input type="checkbox" className="h-5 w-5 accent-blue-500" />
-                AI & Data Analytics
-              </label>
-
-            </div>
-          </div>
-
-          {/* MESSAGE */}
-          <div className="mt-8">
-
-            <h3 className="font-semibold text-gray-700 mb-2">
-              Your Message <span className="text-red-500">*</span>
-            </h3>
-
-            <textarea
-              required
-              rows="5"
-              className="w-full rounded-lg border border-gray-400 bg-gray-50  outline-none focus:border-sky-500 resize-y"
-            ></textarea>
-
-          </div>
-
-          {/* SUBMIT BUTTON */}
-          <div className="mt-6">
-            <button
-              type="submit"
-              className="rounded-md bg-red-500 px-10 py-3 font-semibold text-white transition hover:bg-red-700"
-            >
-              Submit Form
-            </button>
-          </div>
-
-        </form>
-
+        <DemoRequestForm className="p-5 sm:p-8 md:p-10" />
 
         {/* RIGHT SIDE - CONTACT DETAILS */}
         <div className="w-full flex flex-col items-center justify-center px-2 py-8 lg:px-4">
