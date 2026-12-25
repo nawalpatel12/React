@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export default function Footer() {
   return (
@@ -9,7 +10,7 @@ export default function Footer() {
           {/* Logo & Social Icons */}
           <div>
             <div className="mb-2 sm:mb-4">
-              <a href="/">
+              <Link to="/">
                 <img
                   src="/sitelogo.webp"
                   alt="Site Logo"
@@ -18,7 +19,7 @@ export default function Footer() {
                   height="48"
                   className="h-12 w-auto object-contain"
                 />
-              </a>
+              </Link>
             </div>
             <div className="flex gap-3">
               <a
@@ -88,34 +89,34 @@ export default function Footer() {
             <h3 className="text-gray-900 font-bold mb-2 sm:mb-4">Solutions</h3>
             <ul className="space-y-1.5 sm:space-y-3 text-sm text-gray-500">
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/distributor-operations-platform">
+                <Link className="hover:text-sky-600 transition-colors" to="/distributor-operations-platform">
                   Distributor Management System
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/sales-team-automation">
+                <Link className="hover:text-sky-600 transition-colors" to="/sales-team-automation">
                   Salesforce Automation
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/retail-partner-app">
+                <Link className="hover:text-sky-600 transition-colors" to="/retail-partner-app">
                   Retailer App
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/rural-distribution-management">
+                <Link className="hover:text-sky-600 transition-colors" to="/rural-distribution-management">
                   Rural DMS
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/asset-tracking-system">
+                <Link className="hover:text-sky-600 transition-colors" to="/asset-tracking-system">
                   Asset Management
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/aI-and-data-intelligence">
+                <Link className="hover:text-sky-600 transition-colors" to="/ai-and-data-intelligence">
                   AI & Data Analytics
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -125,22 +126,22 @@ export default function Footer() {
             <h3 className="text-gray-900 font-bold mb-2 sm:mb-4">Resources</h3>
             <ul className="space-y-1.5 sm:space-y-3 text-sm text-gray-500">
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/article">
+                <Link className="hover:text-sky-600 transition-colors" to="/article">
                   Blogs
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/#story">
+                <Link className="hover:text-sky-600 transition-colors" to="/#story">
                   Customer Stories
-                </a>
+                </Link>
               </li>
               <li>
-                <button 
-                  type="button" 
+                <Link
+                  to="/contact-us"
                   className="border-0 bg-transparent p-0 hover:text-sky-600 transition-colors cursor-pointer"
                 >
                   Request A Demo
-                </button>
+                </Link>
               </li>
             </ul>
           </div>
@@ -150,19 +151,19 @@ export default function Footer() {
             <h3 className="text-gray-900 font-bold mb-2 sm:mb-4">Company</h3>
             <ul className="space-y-1.5 sm:space-y-3 text-sm text-gray-500">
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/about-us">
+                <Link className="hover:text-sky-600 transition-colors" to="/about-us">
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/career">
+                <Link className="hover:text-sky-600 transition-colors" to="/career">
                   Careers
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="hover:text-sky-600 transition-colors" href="/privacy-policy">
+                <Link className="hover:text-sky-600 transition-colors" to="/privacy-policy">
                   Privacy Policy
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

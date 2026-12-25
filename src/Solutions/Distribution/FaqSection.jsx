@@ -1,42 +1,9 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { HelpCircle, ChevronDown } from "lucide-react";
-
-const FAQ_ITEMS = [
-  {
-    question: "What exactly is a Distributor Management System (DMS)?",
-    answer:
-      "A DMS is a comprehensive digital ecosystem that streamlines the entire supply chain. It synchronizes warehouse inventory, automates order processing, and provides real-time visibility into secondary sales, ensuring that manufacturers and distributors are always in sync.",
-  },
-  {
-    question: "How does the system improve supply chain visibility?",
-    answer:
-      "By utilizing real-time data syncing, our DMS tracks every product movement from the central hub to the retail shelf. This eliminates 'blind spots' in your distribution network and helps prevent stock-outs or overstocking.",
-  },
-  {
-    question: "Can Heera DMS integrate with our existing ERP?",
-    answer:
-      "Absolutely. Our system is built with a robust API-first architecture, allowing seamless bi-directional integration with popular ERPs like SAP, Oracle, and Microsoft Dynamics, as well as custom accounting software.",
-  },
-  {
-    question: "What ROI can we expect after implementation?",
-    answer:
-      "Most clients see a 15-20% reduction in distribution costs within the first six months. This is achieved through optimized route planning, reduced manual errors, and better credit management with retailers.",
-  },
-  {
-    question: "Is the system mobile-friendly for field sales teams?",
-    answer:
-      "Yes, we provide a dedicated mobile application that works offline. Sales reps can take orders, track their targets, and view retail history even in remote areas with poor connectivity.",
-  },
-  {
-    question: "How long does a typical implementation take?",
-    answer:
-      "Depending on the size of your network, a standard implementation ranges from 4 to 8 weeks. This includes system configuration, data migration, and comprehensive training for your staff and distributors.",
-  },
-];
+import { FAQ_ITEMS } from '../../data/solutionPagesDataSection'
 
 export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState(null);
-
   const toggleAccordion = (index) => {
     setOpenIndex(openIndex === index ? null : index);
   };

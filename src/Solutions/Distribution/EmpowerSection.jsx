@@ -17,7 +17,7 @@ const EMPOWER_FEATURES = [
     description:
       "Gain instant insights into secondary sales from distributors to retailers, enabling precise data-driven forecasting.",
     icon: ChartColumn,
-    iconColor: "text-[var(--primary, #3895d3)]",
+    iconColor: "text-sky-400",
     bgColor: "bg-blue-50",
   },
   {
@@ -129,7 +129,7 @@ export default function EmpowerSection() {
                 </p>
 
                 {/* Decorative Bottom Corner Circle */}
-                <div className="absolute -right-10 -bottom-15 h-25 w-25 rounded-full bg-black sm:-right-8 sm:-bottom-8" />
+                <div className="absolute -right-10 -bottom-15 h-25 w-25 rounded-full bg-sky-100 sm:-right-8 sm:-bottom-8" />
 
                 {/* Bottom Icon */}
                 <div className="absolute right-2 bottom-2 sm:right-5 sm:bottom-5">

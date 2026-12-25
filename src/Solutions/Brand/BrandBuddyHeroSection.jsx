@@ -1,5 +1,4 @@
-// src/Solutions/BrandBuddyHeroSection.jsx
-import React from "react";
+import { Link } from "react-router-dom";
 
 export default function BrandBuddyHeroSection({
   badge = "Empower Your Brand",
@@ -9,7 +8,7 @@ export default function BrandBuddyHeroSection({
   description = "Designed for modern CPG and retail brands, BrandBuddy is an advanced in-store promoter app that transforms how field teams operate. With smart dashboards, geo-fenced attendance, and live sales capture, your team can execute retail campaigns with precision, consistency, and absolute accountability.",
   buttonText = "BOOK A DEMO",
   onBookDemo,
-  buttonHref = "/book-demo",
+  buttonHref = "/contact-us",
   imageSrc = "/custommobile.webp",
   imageAlt = "BrandBuddy App Interface",
 }) {
@@ -43,12 +42,12 @@ export default function BrandBuddyHeroSection({
                   {buttonText}
                 </button>
               ) : (
-                <a
-                  href={buttonHref}
+                <Link
+                  to={buttonHref}
                   className="inline-block rounded-xl bg-(--primary,#3895d3) px-3 py-2 text-center text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition-all hover:bg-blue-700 sm:px-8 sm:py-4 sm:text-base"
                 >
                   {buttonText}
-                </a>
+                </Link>
               )}
             </div>
           </div>

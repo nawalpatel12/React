@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function CtaBanner() {
   return (
     <div className="bg-black">
@@ -9,12 +11,12 @@ export default function CtaBanner() {
             </p>
           </div>
           <div className="text-center">
-            <a
-              href="/contact-us"
+            <Link
+              to="/contact-us"
               className="inline-block bg-red-500 text-white py-1 px-2 sm:p-2 rounded-sm sm:rounded-md text-sm sm:text-base hover:bg-red-600 transition-colors"
             >
               CONTACT US
-            </a>
+            </Link>
           </div>
         </div>
       </div>

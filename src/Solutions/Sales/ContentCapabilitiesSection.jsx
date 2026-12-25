@@ -1,4 +1,4 @@
-import React from "react";
+
 import { Database, Sparkles, MonitorPlay, FilePen } from "lucide-react";
 
 const CONTENT_CAPABILITIES = [

@@ -1,7 +1,31 @@
-// src/Solutions/BrandBuddyWorkflowSection.jsx
 import React from "react";
 
 const DEFAULT_STEPS = [
+  {
+    title: "Leave Application and Attendance Regularization",
+    description:
+      "Promoters submit leave requests or correction applications via the mobile app. Managers review, approve, or reject these with comments. The system maintains a digital log for every action, ensuring transparency and traceability in attendance adjustments.",
+  },
+  {
+    title: "Store Assignment and Routing Optimization",
+    description:
+      "Each promoter is mapped to specific stores and areas to avoid overlap. The system ensures precise coverage, optimal routing, and workload balancing for field teams, significantly improving daily operational efficiency and reducing travel overhead.",
+  },
+  {
+    title: "Product Entry and Lifecycle Management",
+    description:
+      "Products are imported through structured data files or entered manually, then activated or deactivated at the store level. The system supports hierarchical structuring at brand and SKU levels to ensure clean categorization and controlled visibility.",
+  },
+  {
+    title: "Regional and Territory Performance Monitoring",
+    description:
+      "Live sales, store visits, and activity data are tracked to assess regional efficiency. Dashboards allow managers to identify high-performing territories and growth opportunities in real-time, backed by granular field data.",
+  },
+  {
+    title: "Real-time Task & Compliance Auditing",
+    description:
+      "Assign specific tasks like shelf-stocking or banner placement. Promoters upload photographic proof which is time-stamped and geo-tagged, allowing for immediate compliance auditing from the central dashboard.",
+  },
   {
     title: "Leave Application and Attendance Regularization",
     description:
@@ -43,7 +67,7 @@ export default function BrandBuddyWorkflowSection({
         <div className="flex flex-col gap-6 sm:gap-16 lg:flex-row lg:items-start">
           {/* Left Column: Scrollable Numbered Steps */}
           <div className="lg:w-1/2">
-            <div className="no-scrollbar max-h-100 space-y-4 overflow-y-auto pr-3 sm:space-y-12 sm:pr-6 lg:max-h-175">
+            <div className="max-h-100 space-y-4 overflow-y-auto pr-3 [scrollbar:none] [&::-webkit-scrollbar]:hidden sm:space-y-12 sm:pr-6 lg:max-h-175">
               {steps.map((step, index) => {
                 const stepNumber = String(index + 1).padStart(2, "0");
                 const isLast = index === steps.length - 1;
@@ -55,7 +79,7 @@ export default function BrandBuddyWorkflowSection({
                   >
                     {/* Vertical Connector Line (hidden on last step) */}
                     {!isLast && (
-                      <div className="absolute top-10 left-3.75 h-full w-0.5 bg-blue-100 transition-colors group-hover:bg-(--primary,#3895d3) sm:left-[22px]" />
+                      <div className="absolute top-10 left-3.75 h-full w-0.5 bg-blue-100 transition-colors group-hover:bg-(--primary,#3895d3) sm:left-5.5" />
                     )}
 
                     {/* Number Badge */}
@@ -76,12 +100,11 @@ export default function BrandBuddyWorkflowSection({
                 );
               })}
             </div>
-
-            {/* Scroll Hint */}
-            <div className="mt-8 hidden animate-pulse items-center gap-2 text-sm font-medium text-blue-400 lg:flex">
-              <span className="h-px w-8 bg-blue-200" />
-              {scrollHint}
-            </div>
+           
+              <p className="absolute mt-4 pl-4 text-sm  text-[#44a5db] sm:mt-6">
+                {scrollHint}
+              </p>
+           
           </div>
 
           {/* Right Column: Dashboard Preview & Summary */}

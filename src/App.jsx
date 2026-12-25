@@ -17,6 +17,7 @@ import WhyChooseSection from "./Solutions/Distribution/WhyChooseSection";
 import FaqSection from "./Solutions/Distribution/FaqSection";
 import OtherServicesSection from "./Components/OtherServicesSection";
 import ArticlesPage from "./Resources/ArticlesPage";
+import Distribution from "./Resources/Blogs";
 import SalesTeamHeroSection from "./Solutions/Sales/SalesTeamHeroSection";
 import SalesCoreFunctionalitySection from "./Solutions/Sales/SalesCoreFunctionalitySection";
 import ContentCapabilitiesSection from "./Solutions/Sales/ContentCapabilitiesSection";
@@ -44,9 +45,10 @@ import FormSection from "./About_Us/ContactUs/FormSection";
 import PartnerHero from "./About_Us/Partners/PartnerHero";
 import OurCommitment from "./About_Us/Partners/OurCommitment";
 import OnboardingJourneySection from "./About_Us/Partners/OnboardingJourneySection";
-import Benefits from "./About_Us/Partners/OnboardingBenefitsSection";
 import OnboardingPillarsSection from "./About_Us/Partners/OnboardingPillarsSection";
 import OnboardingBenefitsSection from "./About_Us/Partners/OnboardingBenefitsSection";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 
 function PageLayout({ children, className = "" }) {
   return (
@@ -124,127 +126,226 @@ const SOLUTION_ROUTES = {
   },
 };
 
-function normalizePathname(rawPathname) {
-  if (!rawPathname || rawPathname === "/") {
-    return "/";
-  }
-  const trimmed = rawPathname.endsWith("/")
-    ? rawPathname.slice(0, -1)
-    : rawPathname;
-  return trimmed.toLowerCase();
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) {
+      const element = document.querySelector(hash);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }, [pathname, hash]);
+
+  return null;
 }
 
 export default function App() {
-  const pathname = normalizePathname(window.location.pathname);
-  const solutionConfig = SOLUTION_ROUTES[pathname];
-
-  if (solutionConfig) {
-    return (
-      <SolutionPageTemplate
-        data={solutionConfig.data}
-        featureOverrides={solutionConfig.featureOverrides}
-        advantageOverrides={solutionConfig.advantageOverrides}
-        capabilityOverrides={solutionConfig.capabilityOverrides}
-      />
-    );
-  }
-
-  if (pathname === "/about-us") {
-    return (
-      <PageLayout>
-        <AboutUsHeroSection {...ABOUT_US_PAGE_DATA.hero} />
-        <AboutOverviewSection {...ABOUT_US_PAGE_DATA.overview} />
-        <AboutExperienceSection {...ABOUT_US_PAGE_DATA.experience} />
-        <AboutTeamSection {...ABOUT_US_PAGE_DATA.team} />
-        <RelatedBlogsSection /> 
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-  if (pathname === '/partner') {
-    return (
-      <PageLayout>
-        <PartnerHero />
-        <OurCommitment />
-        <OnboardingJourneySection />
-         <OnboardingPillarsSection />
-        <OnboardingBenefitsSection />
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-  if (pathname === '/contact-us'){
-    return (
-      <PageLayout>
-        <Contact />
-        <FormSection />
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-  if (pathname=== '/career') {
-    return (
-      <PageLayout>
-        <CareerSection />
-        <WhySalesfusion />
-        <OpenPositionsSection />
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-  if (pathname === "/article") {
-    return (
-      <PageLayout>
-        <ArticlesPage />
-      </PageLayout>
-    );
-  }
-
-  if (pathname === "/distributor-operations-platform") {
-    return (
-      <PageLayout>
-        <DistributionHeroSection />
-        <TradePulseSection />
-        <EmpowerSection />
-        <BrandBuddyFeaturesSection />
-        <WhyChooseSection />
-        <FaqSection />
-        <OtherServicesSection />
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-  if (pathname === "/brand-engagement-suite") {
-    return (
-      <PageLayout>
-        <BrandBuddyHeroSection />
-        <BrandBuddyValueSection />
-        <BrandBuddyFeaturesSection />
-        <BrandBuddyWorkflowSection />
-        <EmpowerSection />
-        <WhyChooseSection />
-        <FaqSection />
-        <Banner />
-      </PageLayout>
-    );
-  }
-
-
   return (
-    <PageLayout className="bg-slate-950">
-      <HeroSection />
-      <TrustedSection />
-      <SolutionsGridSection />
-      <WhyChooseUsSection />
-      <IndustriesSection />
-      <CaseStudySection />
-      <RelatedBlogsSection />
-      <Banner />
-    </PageLayout>
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <PageLayout className="bg-slate-950">
+              <HeroSection />
+              <TrustedSection />
+              <SolutionsGridSection />
+              <WhyChooseUsSection />
+              <IndustriesSection />
+              <CaseStudySection />
+              <RelatedBlogsSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+
+        {Object.entries(SOLUTION_ROUTES).map(([path, config]) => (
+          <Route
+            key={path}
+            path={path}
+            element={
+              <SolutionPageTemplate
+                data={config.data}
+                featureOverrides={config.featureOverrides}
+                advantageOverrides={config.advantageOverrides}
+                capabilityOverrides={config.capabilityOverrides}
+              />
+            }
+          />
+        ))}
+
+        <Route
+          path="/distributor-operations-platform"
+          element={
+            <PageLayout>
+              <DistributionHeroSection />
+              <TradePulseSection />
+              <BrandBuddyFeaturesSection />
+              <EmpowerSection />
+              <WhyChooseSection />
+              <FaqSection />
+              <OtherServicesSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+
+        <Route
+          path="/brand-engagement-suite"
+          element={
+            <PageLayout>
+              <BrandBuddyHeroSection />
+              <BrandBuddyValueSection />
+              <BrandBuddyFeaturesSection />
+              <BrandBuddyWorkflowSection />
+              <EmpowerSection />
+              <WhyChooseSection />
+              <FaqSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+
+        <Route
+          path="/about-us"
+          element={
+            <PageLayout>
+              <AboutUsHeroSection {...ABOUT_US_PAGE_DATA.hero} />
+              <AboutOverviewSection {...ABOUT_US_PAGE_DATA.overview} />
+              <AboutExperienceSection {...ABOUT_US_PAGE_DATA.experience} />
+              <AboutTeamSection {...ABOUT_US_PAGE_DATA.team} />
+              <RelatedBlogsSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/partner"
+          element={
+            <PageLayout>
+              <PartnerHero />
+              <OurCommitment />
+              <OnboardingJourneySection />
+              <OnboardingPillarsSection />
+              <OnboardingBenefitsSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/contact-us"
+          element={
+            <PageLayout>
+              <Contact />
+              <FormSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/career"
+          element={
+            <PageLayout>
+              <CareerSection />
+              <WhySalesfusion />
+              <OpenPositionsSection />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article"
+          element={
+            <PageLayout>
+              <ArticlesPage />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/category/:category"
+          element={
+            <PageLayout>
+              <ArticlesPage />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/1"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="ai-intelligence" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/2"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="asset-tracking" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/3"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="distribution" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/4"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="retail-partner" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/5"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="rural-distribution" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        <Route
+          path="/article/6"
+          element={
+            <PageLayout>
+              <Distribution initialCategory="sales-automation" />
+              <Banner />
+            </PageLayout>
+          }
+        />
+        
+        <Route
+          path="/article/:id"
+          element={
+            <PageLayout>
+              <ArticlesPage />
+              <Banner />
+            </PageLayout>
+          }
+        />
+
+        <Route path="/aI-and-data-intelligence" element={<Navigate to="/ai-and-data-intelligence" replace />} />
+        <Route path="/book-demo" element={<Navigate to="/contact-us" replace />} />
+        <Route path="/privacy-policy" element={<Navigate to="/about-us" replace />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </>
   );
 }

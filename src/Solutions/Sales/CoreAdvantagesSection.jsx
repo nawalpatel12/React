@@ -1,5 +1,4 @@
-// src/Solutions/Sales/CoreAdvantagesSection.jsx
-import React from "react";
+
 import {
   DEFAULT_CORE_ADVANTAGES,
   applyFeatureOverrides,

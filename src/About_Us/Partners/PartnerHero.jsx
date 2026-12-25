@@ -23,9 +23,9 @@ export default function PartnerHero({
         <h1 className="mb-2 text-xl font-bold tracking-tight sm:mb-3 sm:text-3xl md:text-4xl">
           {title}
         </h1>
-        <p className="text-base font-medium text-gray-200 sm:text-lg md:text-xl">
+        <h3 className="text-base font-medium text-gray-200 sm:text-lg md:text-xl">
           {subtitle}
-        </p>
+        </h3>
       </div>
     </section>
   );

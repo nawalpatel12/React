@@ -1,5 +1,6 @@
 
 import { CAREER_PAGE_DATA } from "../../data/solutionPagesDataSection";
+import { Link } from "react-router-dom";
 
 export default function CareerSection({
   title = CAREER_PAGE_DATA.hero.title,
@@ -44,12 +45,12 @@ export default function CareerSection({
               {buttonText}
             </button>
           ) : (
-            <a
-              href={buttonHref}
+            <Link
+              to={buttonHref}
               className="inline-block rounded bg-red-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-5 sm:py-2.5 sm:text-base"
             >
               {buttonText}
-            </a>
+            </Link>
           )}
         </div>
       </div>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function DistributionHeroSection({ onBookDemo }) {
   return (
     <section className="bg-white w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8">
@@ -16,17 +18,17 @@ export default function DistributionHeroSection({ onBookDemo }) {
 
           {/* Right Column: Content & CTA */}
           <div className="order-1 lg:order-2 space-y-4 sm:space-y-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-(--primary) text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-100 bg-sky-100 text-[#44a5db] text-xs font-bold uppercase tracking-wider">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-(--primary) opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-(--primary)" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-sky-100 text-[#44a5db]" />
               </span>
               Next-Gen Distribution
             </div>
 
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-(--primary) leading-[1.1]">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-(--primary) leading-[1.1]">
               Revolutionize Your <br />
-              <span className="text-(--primary)">Operations</span>
+              <span className="text-[#44a5db]">Operations</span>
             </h1>
 
             <h2 className="text-lg sm:text-xl font-semibold text-slate-700 leading-snug max-w-lg">
@@ -42,13 +44,22 @@ export default function DistributionHeroSection({ onBookDemo }) {
             </p>
 
             <div className="pt-4 mb-4">
-              <button
-                type="button"
-                onClick={onBookDemo}
-                className="bg-[#0e5288] hover:bg-black text-white px-5 py-2.5 rounded-md font-bold transition-all active:scale-95 cursor-pointer"
-              >
-                Book A Demo
-              </button>
+              {onBookDemo ? (
+                <button
+                  type="button"
+                  onClick={onBookDemo}
+                  className="bg-[#0e5288] hover:bg-black text-white px-5 py-2.5 rounded-md font-bold transition-all active:scale-95 cursor-pointer"
+                >
+                  Book A Demo
+                </button>
+              ) : (
+                <Link
+                  to="/contact-us"
+                  className="bg-[#0e5288] hover:bg-black text-white px-5 py-2.5 rounded-md font-bold transition-all active:scale-95 cursor-pointer"
+                >
+                  Book A Demo
+                </Link>
+              )}
             </div>
           </div>
         </div>

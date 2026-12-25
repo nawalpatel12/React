@@ -1,5 +1,6 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useNavigate, useParams } from "react-router-dom";
 
 const CATEGORIES = [
  
@@ -30,20 +31,20 @@ const CATEGORIES = [
   },
   {
     label: "AI & Data Intelligence",
-    slug: "aI-and-data-intelligence",
-    href: "/article/category/aI-and-data-intelligence",
+    slug: "ai-and-data-intelligence",
+    href: "/article/category/ai-and-data-intelligence",
   },
 ];
 
 const ARTICLES = [
   {
     id: 1,
-    category: "aI-and-data-intelligence",
+    category: "ai-and-data-intelligence",
     title:
       "Distributor Management involves planning, monitoring, and optimizing the flow of",
     excerpt:
       "Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.",
-    image: "/images/aianddata.png",
+    image: "/aianddata.webp",
     href: "/article/1",
   },
   {
@@ -52,7 +53,7 @@ const ARTICLES = [
     title: "Asset Management in a Distributor Management System (DMS)",
     excerpt:
       "In the dynamic landscape of Consumer Packaged Goods (CPG) companies, having a robust DMS is crucial for scaling and efficiency.",
-    image: "/images/assetmanagement.png",
+    image: "/assetmanagement.webp",
     href: "/article/2",
   },
   {
@@ -61,7 +62,7 @@ const ARTICLES = [
     title: "Complete Guide A Distributor Management System (DMS)",
     excerpt:
       "Explore our comprehensive guide to Distribution Management Systems (DMS), covering features, benefits, and implementation strategies.",
-    image: "/images/distributerplateform.png",
+    image: "/distributerplateform.webp",
     href: "/article/3",
   },
   {
@@ -70,7 +71,7 @@ const ARTICLES = [
     title: "Retailer Application in Distributor Management System",
     excerpt:
       "Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.",
-    image: "/images/retailerpartnerapp.png",
+    image: "/retailerpartnerapp.webp",
     href: "/article/4",
   },
   {
@@ -79,7 +80,7 @@ const ARTICLES = [
     title: "Rural Distributor Management System (Rural DMS)",
     excerpt:
       "Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.",
-    image: "/images/ruralds.png",
+    image: "/ruralds.webp",
     href: "/article/5",
   },
   {
@@ -88,14 +89,22 @@ const ARTICLES = [
     title: "Sales Force Automation (SFA) in Distributor Management System –",
     excerpt:
       "In the dynamic landscape of Consumer Packaged Goods (CPG) companies, having a robust DMS is crucial for scaling and efficiency.",
-    image: "/images/forceteamautomation2.jpeg",
+    image: "/forceteamautomation2.webp",
     href: "/article/6",
   },
 ];
 
+
+
 export default function ArticlesPage() {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { category } = useParams();
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    setSelectedCategory(category || "all");
+  }, [category]);
 
   const filteredArticles =
     selectedCategory === "all"
@@ -105,6 +114,7 @@ export default function ArticlesPage() {
   const handleCategorySelect = (slug) => {
     setSelectedCategory(slug);
     setIsMobileMenuOpen(false);
+    navigate(slug === "all" ? "/article" : `/article/category/${slug}`);
   };
 
   return (
@@ -183,12 +193,12 @@ export default function ArticlesPage() {
                 <p className="mb-3 line-clamp-3 grow text-sm leading-relaxed text-gray-600 sm:mb-6 sm:line-clamp-none">
                   {article.excerpt}
                 </p>
-                <a
-                  href={article.href}
+                <Link
+                  to={article.href}
                   className="mt-auto inline-block text-sm font-bold text-(--primary,#3895d3) transition-colors hover:text-(--hoverprimary,#2578b5)"
                 >
                   Read More
-                </a>
+                </Link>
               </div>
             </article>
           ))}

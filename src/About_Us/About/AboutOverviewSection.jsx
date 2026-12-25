@@ -1,4 +1,4 @@
-// src/About/AboutOverviewSection.jsx
+
 const DEFAULT_PARAGRAPHS = [
   "SalesFusion helps CPG brands transform their Sales & Distribution Management, making operations more effective, efficient, and transparent.",
   "SalesFusion is a specialist in Distribution Automation, delivering an integrated Route-to-Market (RTM) solution tailored to evolving business needs.",

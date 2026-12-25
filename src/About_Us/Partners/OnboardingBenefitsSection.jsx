@@ -1,4 +1,4 @@
-import React from "react";
+
 import { Timer, Wrench, ShieldCheck, CircleDollarSign } from "lucide-react";
 
 const ONBOARDING_BENEFITS = [

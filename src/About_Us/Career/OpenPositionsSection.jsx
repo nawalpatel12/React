@@ -1,4 +1,5 @@
 import { CAREER_PAGE_DATA } from "../../data/solutionPagesDataSection";
+import { Link } from "react-router-dom";
 
 export default function OpenPositonsSection({
   title = "Open Positions",
@@ -46,12 +47,12 @@ export default function OpenPositonsSection({
                     Apply Now
                   </button>
                 ) : (
-                  <a
-                    href={role.href}
+                  <Link
+                    to={role.href}
                     className="text-sm font-semibold text-green-400 transition-colors hover:text-green-300"
                   >
                     Apply Now
-                  </a>
+                  </Link>
                 )}
               </div>
             </div>

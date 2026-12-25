@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const blogsData = [
   {
     id: 1,
@@ -5,7 +7,7 @@ const blogsData = [
     description:
       'Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.',
     image: '/aianddata.webp',
-    link: '/article/1',
+    link: '/ai-and-data-intelligence',
   },
   {
     id: 2,
@@ -13,7 +15,7 @@ const blogsData = [
     description:
       'In the dynamic landscape of Consumer Packaged Goods (CPG) companies, having a robust DMS is crucial for scaling and efficiency.',
     image: '/assetmanagement.webp',
-    link: '/article/2',
+    link: '/asset-tracking-system',
   },
   {
     id: 3,
@@ -21,7 +23,7 @@ const blogsData = [
     description:
       'Explore our comprehensive guide to Distribution Management Systems (DMS), covering features, benefits, and implementation strategies.',
     image: '/distributerplateform.webp',
-    link: '/article/3',
+    link: '/distributor-operations-platform',
   },
   {
     id: 4,
@@ -29,7 +31,7 @@ const blogsData = [
     description:
       'Discover the top challenges facing the distribution industry and effective ways to overcome them using modern technology solutions.',
     image: '/retailerpartnerapp.webp',
-    link: '/article/4',
+    link: '/retail-partner-app',
   },
 ];
 
@@ -65,12 +67,12 @@ export default function RelatedBlogsSection() {
                   {blog.description}
                 </p>
 
-                <a
-                  href={blog.link}
+                <Link
+                  to={blog.link}
                   className="inline-block mx-auto bg-[#0e5288] text-white text-sm font-medium px-3 sm:px-6 py-1.5 sm:py-3 rounded-md w-fit hover:bg-black transition"
                 >
                   READ MORE
-                </a>
+                </Link>
               </div>
             </div>
           ))}

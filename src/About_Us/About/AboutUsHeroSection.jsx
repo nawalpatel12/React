@@ -1,4 +1,4 @@
-// src/Solutions/SalesTeamHeroSection.jsx
+
 export default function AboutUsHeroSection({
   title = "Sales Team Automation",
   subtitle = "Let us tell you a little bit more about us",

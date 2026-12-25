@@ -1,4 +1,4 @@
-import React from "react";
+
 import { Users, GraduationCap, Settings2, ClipboardCheck } from "lucide-react";
 
 const ONBOARDING_PILLARS = [

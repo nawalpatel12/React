@@ -1,5 +1,4 @@
-// src/Solutions/SalesTeamHeroSection.jsx
-import React from "react";
+import { Link } from "react-router-dom";
 
 export default function SalesTeamHeroSection({
   title = "Sales Team Automation",
@@ -7,7 +6,7 @@ export default function SalesTeamHeroSection({
   buttonText = "Book Demo",
   backgroundImage = "/dynamic.webp",
   onBookDemo,
-  buttonHref = "/book-demo",
+  buttonHref = "/contact-us",
 }) {
   return (
     <section className="relative flex h-72 w-full items-center justify-center overflow-hidden sm:h-96 md:h-112">
@@ -41,12 +40,12 @@ export default function SalesTeamHeroSection({
               {buttonText}
             </button>
           ) : (
-            <a
-              href={buttonHref}
+            <Link
+              to={buttonHref}
               className="inline-block rounded bg-red-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-5 sm:py-2.5 sm:text-base"
             >
               {buttonText}
-            </a>
+            </Link>
           )}
         </div>
       </div>

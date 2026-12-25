@@ -1,4 +1,4 @@
-// src/About/AboutExperienceSection.jsx
+
 import { Store, MapPinned, Database, TrendingUp } from "lucide-react";
 
 const DEFAULT_STATS = [

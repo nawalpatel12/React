@@ -1,5 +1,6 @@
 import React from "react";
 import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const OTHER_SERVICES = [
   {
@@ -87,13 +88,13 @@ export default function OtherServicesSection() {
               </div>
 
               {/* Action Link */}
-              <a
-                href={service.href}
+              <Link
+                to={service.href}
                 className="group/btn inline-flex items-center gap-2 text-sm font-bold tracking-wider text-(--primary,#3895d3) uppercase"
               >
                 <span>Read More</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-2" />
-              </a>
+              </Link>
             </div>
           ))}
         </div>

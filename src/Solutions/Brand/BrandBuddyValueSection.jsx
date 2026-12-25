@@ -1,42 +1,6 @@
-// src/Solutions/BrandBuddyValueSection.jsx
-import React from "react";
-import { Target, Zap, ChartColumn, ShieldCheck } from "lucide-react";
 
-const DEFAULT_CARDS = [
-  {
-    eyebrow: "The All-in-One Ecosystem",
-    title: "What BrandBuddy Does",
-    icon: Target,
-    iconBgClass: "bg-blue-600",
-    points: [
-      "Unified platform to manage promoters, tasks, and inventory in one place.",
-      "Real-time visibility into product movement at the individual retailer level.",
-      "Complete oversight for brand managers to optimize in-store performance.",
-    ],
-  },
-  {
-    eyebrow: "Seamless Field Execution",
-    title: "How It Works",
-    icon: Zap,
-    iconBgClass: "bg-indigo-600",
-    points: [
-      "Intuitive interface designed for rapid daily tracking and reporting.",
-      "Verified check-ins via geo-fencing and live photographic proof of work.",
-      "Enterprise-grade infrastructure that scales from 10 to 10,000+ stores.",
-    ],
-  },
-  {
-    eyebrow: "The Competitive Edge",
-    title: "Why It Wins",
-    icon: ChartColumn,
-    iconBgClass: "bg-blue-700",
-    points: [
-      "Ensures 100% retail compliance and high-performing field execution.",
-      "Turns raw data into actionable insights for immediate store-level impact.",
-      "Provides leadership teams with total confidence and control at scale.",
-    ],
-  },
-];
+import { Target, Zap, ChartColumn, ShieldCheck } from "lucide-react";
+import { DEFAULT_CARDS } from '../../data/solutionPagesDataSection'
 
 export default function BrandBuddyValueSection({
   eyebrow = "Efficiency Redefined",

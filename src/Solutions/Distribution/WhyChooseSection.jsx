@@ -71,18 +71,18 @@ const WHY_FEATURES = [
 
 export default function WhyChooseSection() {
   return (
-    <section className="bg-(--bg-primary,#f8fafc) px-3 py-5 sm:px-4 sm:py-10 md:py-24">
+    <section className="bg-sky-100 px-3 py-5 sm:px-4 sm:py-10 md:py-24">
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-4 flex flex-col justify-between gap-6 sm:mb-12 md:flex-row md:items-end">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
+          <div className="max-w-3xl">
+            <h2 className="text-2xl font-bold leading-tight text-slate-900 sm:text-3xl">
               Why leading brands choose{" "}
-              <span className="text-(--primary,#3895d3)">
+              <span className="text-[#44a5db]">
                 SalesFusion DMS
               </span>
             </h2>
-            <p className="mt-4 text-base text-slate-600 sm:text-lg">
+            <p className="mt-4 text-sm text-slate-600 sm:text-md">
               Driving efficiency and growth through decades of innovation and
               specialized industry focus.
             </p>
