@@ -81,7 +81,7 @@ export default function IndustriesSection() {
     <section className="bg-[#dbecf9] w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8 text-white">
       <div className="max-w-7xl mx-auto sm:px-4 ">
         {/* Section Heading */}
-        <h1 className="text-center pb-4 sm:py-10 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-black">
+        <h1 className="text-center pb-4 sm:py-10 text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-black">
           Industries We Serve
         </h1>
 
@@ -99,7 +99,7 @@ export default function IndustriesSection() {
                   <h3 className="text-gray-800 font-bold tracking-wide mb-4 uppercase text-sm sm:text-base">
                     {item.title}
                   </h3>
-                  <p className="text-gray-600 leading-relaxed mb-6 text-xs sm:text-sm">
+                  <p className="text-gray-600 leading-relaxed mb-4 text-md sm:text-md">
                     {isExpanded ? item.fullDesc : item.shortDesc}
                   </p>
                 </div>
@@ -108,16 +108,16 @@ export default function IndustriesSection() {
                   <button
                     type="button"
                     onClick={() => toggleCard(item.id)}
-                    className="relative inline-flex items-center gap-2 text-[#0e5288] font-bold text-xs tracking-widest hover:text-sky-600 uppercase cursor-pointer"
+                    className="relative inline-flex items-center gap-2 text-[#44a5db] font-bold text-xs tracking-widest hover:text-sky-600 uppercase cursor-pointer"
                   >
-                    <span className="absolute -left-2 w-8 h-8 bg-blue-400/30 rounded-full" />
+                    <span className="absolute -left-2 w-10 h-10 bg-blue-400/30 rounded-full" />
                     <span className="relative z-10">
                       {isExpanded ? 'SHOW LESS' : 'KNOW MORE'}
                     </span>
                     {isExpanded ? (
-                      <ChevronUp className="w-4 h-4 text-[#0e5288] relative z-10" />
+                      <ChevronUp className="w-4 h-4 text-[#44a5db] relative z-10" />
                     ) : (
-                      <ArrowRight className="w-4 h-4 text-[#0e5288] relative z-10" />
+                      <ArrowRight className="w-4 h-4 text-[#44a5db] relative z-10" />
                     )}
                   </button>
                 </div>

@@ -51,7 +51,7 @@ const FormSection = () => {
 
             <iframe
               title="B&S Building Location"
-              src="https://www.google.com/maps?q=B%26S%20Building%2C%20Sankhamul%2C%20Kathmandu%2C%20Nepal&output=embed"
+              src="https://maps.google.com/maps?q=M8PP%2B437%20B%26S%20Building%2C%20Sankhamul%2C%20Kathmandu%2044600%2C%20Nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="400"
               style={{ border: 0 }}

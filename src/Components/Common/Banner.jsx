@@ -1,6 +1,8 @@
-import { Link } from "react-router-dom";
+import { useDemoRequest } from "./DemoRequestContext";
 
 export default function CtaBanner() {
+  const { openDemoRequest } = useDemoRequest();
+
   return (
     <div className="bg-black">
       <div className="container mx-auto px-2.5">
@@ -11,12 +13,13 @@ export default function CtaBanner() {
             </p>
           </div>
           <div className="text-center">
-            <Link
-              to="/contact-us"
-              className="inline-block bg-red-500 text-white py-1 px-2 sm:p-2 rounded-sm sm:rounded-md text-sm sm:text-base hover:bg-red-600 transition-colors"
+            <button
+              type="button"
+              onClick={openDemoRequest}
+              className="inline-block bg-red-500 text-white py-1.5 px-2.5 sm:p-1 rounded-sm sm:rounded-md text-sm sm:text-base hover:bg-red-600 transition-colors"
             >
               CONTACT US
-            </Link>
+            </button>
           </div>
         </div>
       </div>

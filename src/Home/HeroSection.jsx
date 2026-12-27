@@ -33,7 +33,7 @@ function HeroSection() {
           {/* Right Side - Content */}
           <div className="text-white">
             {/* Badge */}
-            <span className="inline-flex items-center rounded-full bg-white/10 px-4 py-1 text-sm font-bold tracking-wide text-white">
+            <span className="inline-flex items-center rounded-full bg-white/10 px-4 py-1 text-sm font-bold! tracking-wide! text-bluish text-white">
               SalesFusion Platform
             </span>
 

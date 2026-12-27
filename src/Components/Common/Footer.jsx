@@ -59,7 +59,7 @@ export default function Footer() {
           <div className="space-y-4 text-sm">
             <div className="flex items-start space-x-3">
               <MapPin className="w-5 h-5 text-gray-500 mt-0.5 shrink-0" />
-              <p className="leading-relaxed text-gray-500">
+              <p className="leading-relaxed text-[16px] text-gray-500">
                 2nd Floor,Baneshwar, <br />
                 B & S Complex, <br />
                 Sankhamul - Balkumari Rd, <br />

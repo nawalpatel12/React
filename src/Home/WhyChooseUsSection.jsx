@@ -115,7 +115,7 @@ export default function WhyChooseUsSection() {
                   <div className="grid min-h-65 items-center gap-8 rounded-tl-4xl bg-white px-4 py-5 sm:min-h-75 sm:p-8 md:grid-cols-2 md:p-12">
 
                     <div>
-                      <h3 className="mb-4 text-2xl font-bold text-[#0e5288] md:text-3xl">
+                      <h3 className="mb-4 text-2xl font-bold text-[#242360] md:text-3xl">
                         {slide.title}
                       </h3>
 

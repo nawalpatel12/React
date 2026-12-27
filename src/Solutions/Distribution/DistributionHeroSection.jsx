@@ -20,13 +20,13 @@ export default function DistributionHeroSection({ onBookDemo }) {
           <div className="order-1 lg:order-2 space-y-4 sm:space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-100 bg-sky-100 text-[#44a5db] text-xs font-bold uppercase tracking-wider">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-(--primary) opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-sky-100 text-[#44a5db]" />
+                <span className="animate-ping absolute  h-full w-full rounded-full bg-sky-300" />
+                <span className="absolute inline-flex rounded-full h-2 w-2 bg-sky-500 " />
               </span>
               Next-Gen Distribution
             </div>
 
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-(--primary) leading-[1.1]">
+            <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-(--primary) leading-[1.1]">
               Revolutionize Your <br />
               <span className="text-[#44a5db]">Operations</span>
             </h1>

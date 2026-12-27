@@ -39,7 +39,7 @@ export default function RelatedBlogsSection() {
   return (
     <section className="w-full bg-white py-5 sm:py-10 md:py-20 px-4">
       <div className="container mx-auto">
-        <h1 className="text-[#0e5288] text-2xl sm:text-3xl md:text-4xl font-semibold mb-4 sm:mb-14 text-center">
+        <h1 className="text-[#242360] text-xl sm:text-2xl md:text-3xl font-semibold mb-4 sm:mb-14 text-center">
           Related Blogs
         </h1>
 
@@ -59,7 +59,7 @@ export default function RelatedBlogsSection() {
               </div>
 
               <div className="p-4 pt-0 sm:pt-4 flex flex-col flex-1">
-                <h2 className="text-[#0e5288] text-base sm:text-lg font-semibold mb-2 sm:mb-3 leading-snug line-clamp-2 sm:line-clamp-none">
+                <h2 className="text-[#242360] text-lg sm:text-xl font-semibold mb-2 sm:mb-3 leading-snug line-clamp-2 sm:line-clamp-none">
                   {blog.title}
                 </h2>
 

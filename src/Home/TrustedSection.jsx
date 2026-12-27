@@ -50,10 +50,10 @@ export default function TrustedSection() {
           {/* Left Column: Copy & Stats */}
           <div className="flex flex-col space-y-3 sm:space-y-8">
             <div className="space-y-2 sm:space-y-4">
-              <h1 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0e5288]">
+              <h1 className="font-bold text-md sm:text-2xl md:text-3xl text-[#242360]">
                 Trusted by great brands
               </h1>
-              <div className="w-20 h-1.5 bg-[#0e5288] rounded-full" />
+              <div className="w-20 h-1.5 bg-[#44a5db] rounded-full" />
               <p className="text-gray-600 leading-relaxed max-w-xl text-sm sm:text-base">
                 HSPL’s esteemed customers derive huge business benefits as a
                 result of the automation of after-sales value-chain using our
@@ -64,9 +64,9 @@ export default function TrustedSection() {
 
             {/* Metrics Row */}
             <div className="flex sm:grid grid-cols-2 md:grid-cols-3 gap-6 border-t border-gray-100 pt-3 sm:pt-8">
-              <div className="flex flex-col space-y-1">
+              <div className="flex flex-col space-y-1 -mt-5">
                 <div className="flex items-center space-x-2 mb-1">
-                  <Users className="w-5 h-5 text-[#0e5288]" />
+                  <Users className="w-5 h-5 text-[#44a5db]" />
                 </div>
                 <span className="text-lg sm:text-2xl md:text-3xl font-bold text-gray-900">
                   18k
@@ -76,9 +76,9 @@ export default function TrustedSection() {
                 </span>
               </div>
 
-              <div className="flex flex-col space-y-1">
+              <div className="flex flex-col space-y-1 -mt-5">
                 <div className="flex items-center space-x-2 mb-1">
-                  <TrendingUp className="w-5 h-5 text-[#0e5288]" />
+                  <TrendingUp className="w-5 h-5 text-[#44a5db]" />
                 </div>
                 <span className="text-lg sm:text-2xl md:text-3xl font-bold text-gray-900">
                   15 Years

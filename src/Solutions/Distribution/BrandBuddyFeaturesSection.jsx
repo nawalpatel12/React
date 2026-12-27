@@ -1,4 +1,7 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { FreeMode } from 'swiper/modules';
+import 'swiper/css';
 import {
   ChevronLeft,
   ChevronRight,
@@ -74,17 +77,16 @@ const brandBuddyTabs = [
 
 export default function BrandBuddyFeaturesSection() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const tabStripRef = useRef(null);
 
   const currentTab = brandBuddyTabs[activeIndex];
 
   const handlePrev = () => {
-    setActiveIndex((prev) =>
-      prev === 0 ? brandBuddyTabs.length - 1 : prev - 1
-    );
+    tabStripRef.current?.slidePrev();
   };
 
   const handleNext = () => {
-    setActiveIndex((prev) => (prev + 1) % brandBuddyTabs.length);
+    tabStripRef.current?.slideNext();
   };
 
   return (
@@ -92,7 +94,7 @@ export default function BrandBuddyFeaturesSection() {
       <div className="container mx-auto px-3 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-4xl mx-auto mb-4 sm:mb-16">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#44a5db] mb-4 sm:mb-6">
+          <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#44a5db] mb-4 sm:mb-6">
             Core Features of BrandBuddy
           </h1>
 
@@ -120,12 +122,23 @@ export default function BrandBuddyFeaturesSection() {
           </button>
 
           
-            <div className="overflow-x-hidden flex items-center gap-2.5  ">
+            <Swiper
+              modules={[FreeMode]}
+              freeMode
+              slidesPerView="auto"
+              spaceBetween={10}
+              speed={400}
+              onSwiper={(swiper) => {
+                tabStripRef.current = swiper;
+              }}
+              className="feature-swiper flex items-center"
+            >
               {brandBuddyTabs.map((tab, index) => {
                 const TabIcon = tab.icon;
                 const isActive = index === activeIndex;
 
                 return (
+                  <SwiperSlide key={tab.id} className='!w-auto'>
                   <button
                     key={tab.id}
                     type="button"
@@ -139,9 +152,10 @@ export default function BrandBuddyFeaturesSection() {
                     <TabIcon className="w-4 sm:w-5 h-4 sm:h-5" />
                     <span>{tab.label}</span>
                   </button>
+                  </SwiperSlide>
                 );
               })}
-            </div>
+            </Swiper>
           
 
           <button

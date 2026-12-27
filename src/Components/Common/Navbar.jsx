@@ -1,8 +1,8 @@
 
-import { useCallback, useState } from 'react';
+import { useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import DemoRequestModal from '../../About_Us/ContactUs/DemoRequestModal';
+import { useDemoRequest } from './DemoRequestContext';
 
 const navMenus = {
   solution: [
@@ -39,7 +39,7 @@ function DesktopDropdown({ title, items }) {
         <ChevronDown className="w-4 h-3 transition-transform duration-300 ease-in-out group-hover:rotate-180" />
       </button>
 
-      <div className="invisible absolute top-full left-0 z-50 w-64 -translate-y-2 transform rounded-b-lg border-t-2 border-sky-500 bg-white opacity-0 shadow-xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+      <div className="invisible absolute top-full left-0 z-50 w-64 -translate-y-2 transform rounded-b-lg border-t-2 border-sky-500 bg-white opacity-0 shadow-xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
         <div className="py-2">
           {items.map((item) => (
             <Link
@@ -47,7 +47,7 @@ function DesktopDropdown({ title, items }) {
               to={item.href}
               className="flex items-center justify-between px-6 py-3 hover:bg-blue-50 transition-colors group/item"
             >
-              <span className="text-sm text-gray-800 group-hover/item:text-sky-600">
+              <span className="text-sm text-gray-700 font-semibold group-hover/item:text-sky-600">
                 {item.label}
               </span>
             </Link>
@@ -100,8 +100,7 @@ function MobileDropdown({ title, items, onNavigate }) {
 // Main Navbar
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [demoModalOpen, setDemoModalOpen] = useState(false);
-  const closeDemoModal = useCallback(() => setDemoModalOpen(false), []);
+  const { openDemoRequest } = useDemoRequest();
 
   return (
     <header className="sticky top-0 z-50 w-full bg-white font-sans shadow-xs">
@@ -151,8 +150,8 @@ export default function Navbar() {
 
               <button
                 type="button"
-                onClick={() => setDemoModalOpen(true)}
-                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold uppercase tracking-wide text-sky-600 transition-colors hover:bg-[#cbe6fe] xl:px-6"
+                onClick={openDemoRequest}
+                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold uppercase tracking-wide text-[#44a5db] transition-colors hover:bg-[#cbe6fe] xl:px-6"
               >
                 Book a Demo
               </button>
@@ -250,7 +249,7 @@ export default function Navbar() {
               type="button"
               onClick={() => {
                 setMobileMenuOpen(false);
-                setDemoModalOpen(true);
+                openDemoRequest();
               }}
               className="w-full bg-[#DDEFFF] hover:bg-[#cbe6fe] text-sky-600 font-bold text-sm px-4 py-3 rounded-sm transition-colors uppercase tracking-wide"
             >
@@ -270,10 +269,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      <DemoRequestModal
-        isOpen={demoModalOpen}
-        onClose={closeDemoModal}
-      />
     </header>
   );
 }

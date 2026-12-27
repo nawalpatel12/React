@@ -1,4 +1,5 @@
 import Navbar from "./Components/Common/Navbar";
+import { DemoRequestProvider } from "./Components/Common/DemoRequestContext";
 import HeroSection from "./Home/HeroSection";
 import TrustedSection from "./Home/TrustedSection";
 import SolutionsGridSection from "./Home/SolutionsGridSection";
@@ -51,11 +52,13 @@ import { useEffect } from "react";
 
 function PageLayout({ children, className = "" }) {
   return (
-    <div className={`min-h-screen ${className}`}>
-      <Navbar />
-      {children}
-      <Footer />
-    </div>
+    <DemoRequestProvider>
+      <div className={`min-h-screen ${className}`}>
+        <Navbar />
+        {children}
+        <Footer />
+      </div>
+    </DemoRequestProvider>
   );
 }
 

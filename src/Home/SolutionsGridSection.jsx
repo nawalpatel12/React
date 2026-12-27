@@ -41,7 +41,7 @@ export default function SolutionsGridSection() {
   return (
     <section className="bg-[#f4f8fc] w-full py-5 sm:py-10 md:py-20 px-3 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto sm:px-4">
-        <h1 className="text-[#44a5db] text-2xl sm:text-3xl md:text-4xl font-semibold mb-5 sm:mb-14 text-center">
+        <h1 className="text-[#44a5db] text-xl sm:text-2xl md:text-3xl font-semibold mb-5 sm:mb-14 text-center">
           How SalesFusion can help you?
         </h1>
 
@@ -60,11 +60,11 @@ export default function SolutionsGridSection() {
                 />
               </div>
 
-              <h3 className="text-(--primary) font-semibold text-base sm:text-lg mb-2">
+              <h3 className="text-md font-semibold text-base sm:text-md mb-2">
                 {item.title}
               </h3>
 
-              <p className="text-gray-600 text-xs sm:text-sm leading-relaxed max-w-xs">
+              <p className="text-gray-600 text-md sm:text-md leading-relaxed max-w-xs">
                 {item.description}
               </p>
             </div>

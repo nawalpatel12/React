@@ -5,11 +5,11 @@ export default function TradePulseSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-16 items-center">
           {/* Left Column: TradePulse Overview */}
           <div className="space-y-4 sm:space-y-8">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-primary leading-[1.1]">
+            <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-primary leading-[1.1]">
               Experience <span className="text-[#44a5db]">Unmatched Efficiency</span> With salesfusion DMS
             </h1>
 
-            <div className="flex items-center space-x-4 border-l-4 border-(--primary) pl-2 sm:pl-6 sm:py-2">
+            <div className="flex items-center space-x-4 border-l-4 border-sky-400 pl-2 sm:pl-6 sm:py-2">
               <div className="bg-slate-900 text-white p-2 rounded-lg font-black text-[10px] sm:text-xl italic tracking-tighter">
                 TRADE<span className="text-[#44a5db]">PULSE</span>
               </div>

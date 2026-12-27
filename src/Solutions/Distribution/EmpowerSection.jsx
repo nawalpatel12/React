@@ -92,13 +92,13 @@ export default function EmpowerSection() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-5 text-center sm:mb-16">
-          <h2 className="mb-6 text-3xl font-bold tracking-tight text-[#1a234d] sm:text-4xl">
+          <h2 className="mb-6 text-xl font-bold tracking-tight text-[#1a234d] sm:text-3xl">
             Empower Your{" "}
-            <span className="text-(--primary,#3895d3)">
+            <span className="text-[#44a5db]">
               Distribution Network
             </span>
           </h2>
-          <p className="mx-auto max-w-3xl text-base text-slate-600 sm:text-lg">
+          <p className="mx-auto max-w-3xl text-md text-slate-600 sm:text-md">
             The Heera DMS provides a comprehensive suite of tools designed to
             optimize your entire supply chain. From secondary sales visibility
             to automated compliance, we help FMCG brands scale with confidence.
@@ -116,12 +116,11 @@ export default function EmpowerSection() {
                 className="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white px-4 pt-2 pb-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
               >
                 <div className="mb-2 flex items-center gap-x-4">
-                  <div
-                    className={`h-2 w-2 rounded-full transition-transform duration-300 group-hover:scale-110 ${item.bgColor}`}
-                  />
-                  <h3 className="text-xl font-bold text-slate-900">
-                    {item.title}
-                  </h3>
+                  <div>
+                    <h3 className="text-xl font-bold text-slate-900">
+                      {item.title}
+                    </h3>
+                  </div>
                 </div>
 
                 <p className="text-base leading-relaxed text-slate-600">
