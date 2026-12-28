@@ -46,7 +46,7 @@ export default function OtherServicesSection() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-5 text-center sm:mb-8 md:mb-16">
-          <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
+          <h1 className="text-xl sm:text-3xl font-black tracking-tight text-slate-900">
             Other Services You{" "}
             <span className="text-(--primary,#3895d3)">
               Might Be Looking For

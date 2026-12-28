@@ -50,7 +50,7 @@ export default function ContentCapabilitiesSection({
             <div className="h-px w-12 bg-blue-200" />
           </div>
 
-          <h2 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <h2 className="mb-4 text-lg font-bold tracking-tight text-slate-900 sm:text-xl">
             {title}
           </h2>
 

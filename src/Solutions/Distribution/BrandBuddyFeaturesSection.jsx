@@ -205,7 +205,7 @@ export default function BrandBuddyFeaturesSection() {
                     key={point}
                     className="flex items-start gap-1.5 sm:gap-3 group"
                   >
-                    <div className="mt-1 bg-blue-100 p-1 rounded-full text-(--primary) group-hover:bg-blue-600 group-hover:text-white transition-colors shrink-0">
+                    <div className="mt-1 bg-blue-100 p-1 rounded-full text-[#44a5bd] group-hover:bg-blue-600 group-hover:text-white transition-colors shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
                     <span className="text-slate-700 text-xs sm:text-base leading-relaxed font-medium">

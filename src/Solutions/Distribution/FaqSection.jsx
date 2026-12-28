@@ -16,7 +16,7 @@ export default function FaqSection() {
           <h2 className="mb-3 text-sm font-bold tracking-widest text-white uppercase">
             Got Questions?
           </h2>
-          <h1 className="text-3xl font-extrabold text-white sm:text-4xl">
+          <h1 className="text-xl font-extrabold text-white sm:text-3xl">
             Frequently Asked Questions
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-base text-white">
@@ -26,14 +26,18 @@ export default function FaqSection() {
         </div>
 
         {/* Accordion Grid */}
-        <div className="grid grid-cols-1 items-start gap-3 sm:gap-6 md:grid-cols-2">
+        <div className="grid grid-cols-1 items-start gap-3 sm:gap-6 md:grid-cols-2 ">
           {FAQ_ITEMS.map((item, index) => {
             const isOpen = openIndex === index;
 
             return (
               <div
                 key={index}
-                className="group rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:border-slate-300 sm:rounded-2xl"
+                className={`group rounded-xl border bg-white transition-all duration-300 sm:rounded-2xl ${
+                  isOpen
+                    ? "border-white shadow-[0_0_18px_rgba(255,255,255,0.78),0_0_38px_rgba(56,149,211,0.48)]"
+                    : "border-slate-200 hover:border-slate-300"
+                }`}
               >
                 <button
                   type="button"
@@ -42,10 +46,14 @@ export default function FaqSection() {
                   className="flex w-full items-center justify-between p-3 text-left focus:outline-none sm:p-6"
                 >
                   <div className="flex items-center gap-2 sm:gap-4">
-                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-(--primary,#3895d3) transition-colors">
+                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-(--primary,#3895d3)  transition-colors">
                       <HelpCircle className="h-5 w-5" />
                     </div>
-                    <span className="text-sm font-bold leading-tight text-slate-800 sm:text-base">
+                    <span
+                      className={`text-sm font-bold leading-tight transition-colors sm:text-base ${
+                        isOpen ? "text-(--primary,#3895d3)" : "text-slate-800"
+                      }`}
+                    >
                       {item.question}
                     </span>
                   </div>

@@ -404,7 +404,7 @@ export const SALES_TEAM_PAGE_DATA = {
   coreFunctionality: {
     title: "Core Functionality",
     subtitle:
-      "Streamline the end-to-end sales cycle, from the first touchpoint to the final contract.",
+      " Core functionality in 2025 focuses on streamlining the end-to-end sales cycle, from the first touchpoint to the final contract.",
     eyebrow: "How it works",
     imageSrc: "/salesfunctionality.webp",
     imageAlt: "Sales core functionality preview",

@@ -160,7 +160,7 @@ export default function Navbar() {
                 href="https://user.salesfusion.online/login"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold tracking-wide text-sky-600 transition-colors hover:bg-[#cbe6fe] xl:px-6"
+                className="whitespace-nowrap rounded-sm bg-[#DDEFFF] px-3 py-3 text-sm font-bold tracking-wide text-[#44a5db] transition-colors hover:bg-[#cbe6fe] xl:px-6"
               >
                 Log In
               </a>

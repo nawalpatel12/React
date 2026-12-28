@@ -14,14 +14,14 @@ export default function BrandBuddyValueSection({
       <div className="container mx-auto px-3 sm:px-6">
         {/* Section Header */}
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-20">
-          <h2 className="mb-1.5 font-bold tracking-wider text-(--primary,#3895d3) uppercase sm:mb-3">
+          <h2 className="mb-1.5 text-xl font-bold tracking-wider text-(--primary,#44a5db) uppercase sm:mb-3">
             {eyebrow}
           </h2>
-          <h1 className="mb-2 text-3xl font-extrabold text-slate-900 sm:mb-4 sm:text-4xl lg:text-5xl">
+          <h1 className="mb-2 text-xl font-extrabold text-slate-900 sm:mb-4 sm:text-2xl lg:text-3xl">
             {headingPrefix}{" "}
             <span className="text-(--primary,#3895d3)">{highlightText}</span>
           </h1>
-          <p className="text-slate-600">{subtitle}</p>
+          <p className="text-slate-800">{subtitle}</p>
         </div>
 
         {/* 3-Column Feature Cards */}

@@ -7,7 +7,7 @@ import {
 export default function CoreAdvantagesSection({
   eyebrow = "Core Advantages",
   title = "Unlocking Growth Potential",
-  subtitle = "Choose the right automation setup to match team size, workflow complexity, and growth speed.",
+  subtitle = "In 2025, businesses must choose between visual 'no-code' builders and traditional 'custom code' development based on their complexity needs.",
   advantages = DEFAULT_CORE_ADVANTAGES,
   advantageOverrides = {},
 }) {
@@ -21,10 +21,10 @@ export default function CoreAdvantagesSection({
       <div className="mx-auto max-w-7xl sm:px-4">
         {/* Header */}
         <div className="mb-4 text-center sm:mb-16">
-          <h2 className="mb-1.5 text-sm font-black tracking-widest text-(--primary,#3895d3) uppercase sm:mb-3">
+          <h2 className="mb-1.5 text-xl font-black tracking-widest text-(--primary,#3895d3) uppercase sm:mb-3">
             {eyebrow}
           </h2>
-          <h1 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
+          <h1 className="text-xl font-extrabold text-slate-900 sm:text-3xl">
             {title}
           </h1>
           <p className="mx-auto mt-2 max-w-2xl text-slate-600 sm:mt-4">
@@ -39,7 +39,7 @@ export default function CoreAdvantagesSection({
             return (
               <div
                 key={item.title}
-                className={`group relative rounded-xl border bg-white p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-slate-200/50 sm:rounded-3xl sm:p-8 ${item.borderColor}`}
+                className={`group relative rounded-xl border bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-200/50 sm:rounded-3xl sm:p-8 ${item.borderColor}`}
               >
                 <div
                   className={`mb-3 flex h-10 w-10 items-center justify-center rounded-lg transition-transform duration-300 group-hover:scale-110 sm:mb-6 sm:h-14 sm:w-14 sm:rounded-2xl ${item.iconWrapper}`}

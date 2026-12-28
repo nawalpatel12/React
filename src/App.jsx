@@ -6,7 +6,8 @@ import SolutionsGridSection from "./Home/SolutionsGridSection";
 import WhyChooseUsSection from "./Home/WhyChooseUsSection";
 import IndustriesSection from "./Home/IndustriesSection";
 import CaseStudySection from "./Home/CaseStudySection";
-import RelatedBlogsSection from "./Home/RelatedBlogsSection";
+import RelatedBlogsSection from "./Components/RelatedBlogsSection";
+import SalesRelatedBlogsSection from "./Solutions/Sales/RelatedBlogsSection";
 import Banner from "./Components/Common/Banner";
 import Footer from "./Components/Common/Footer";
 import DistributionHeroSection from "./Solutions/Distribution/DistributionHeroSection";
@@ -67,6 +68,7 @@ function SolutionPageTemplate({
   featureOverrides = {},
   advantageOverrides = {},
   capabilityOverrides = {},
+  blogOverrides,
 }) {
   return (
     <PageLayout>
@@ -83,7 +85,11 @@ function SolutionPageTemplate({
         {...data.coreAdvantages}
         advantageOverrides={advantageOverrides}
       />
-      <RelatedBlogsSection />
+      {blogOverrides ? (
+        <SalesRelatedBlogsSection blogOverrides={blogOverrides} />
+      ) : (
+        <RelatedBlogsSection />
+      )}
       <OtherServicesSection />
       <Banner />
     </PageLayout>
@@ -96,6 +102,17 @@ const SOLUTION_ROUTES = {
     featureOverrides: {},
     advantageOverrides: {},
     capabilityOverrides: {},
+    blogOverrides: [
+      {
+        id: 6,
+        title:
+          "Sales Force Automation (SFA) in Distributor Management System –",
+        description:
+          "In the dynamic landscape of Consumer Packaged Goods (CPG) companies, having a robust DMS is crucial for scaling and efficiency.",
+        image: "/forceteamautomation2.webp",
+        link: "/article/6",
+      },
+    ],
   },
   "/retail-partner-app": {
     data: RETAIL_PARTNER_PAGE_DATA,
@@ -176,6 +193,8 @@ export default function App() {
                 featureOverrides={config.featureOverrides}
                 advantageOverrides={config.advantageOverrides}
                 capabilityOverrides={config.capabilityOverrides}
+                blogOverrides={config.blogOverrides}
+                blogOverrides={config.blogOverrides}
               />
             }
           />

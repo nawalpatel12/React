@@ -1,5 +1,8 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
+
 import {
   Award,
   Zap,
@@ -9,9 +12,6 @@ import {
   Puzzle,
   ChevronRight,
 } from "lucide-react";
-
-import "swiper/css";
-import "swiper/css/pagination";
 
 const WHY_FEATURES = [
   {
@@ -72,9 +72,9 @@ const WHY_FEATURES = [
 export default function WhyChooseSection() {
   return (
     <section className="bg-sky-100 px-3 py-5 sm:px-4 sm:py-10 md:py-24">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto w-full">
         {/* Header */}
-        <div className="mb-4 flex flex-col justify-between gap-6 sm:mb-12 md:flex-row md:items-end">
+        <div className="mb-4 flex flex-col justify-around gap-6 sm:mb-12 md:flex-row md:items-end">
           <div className="max-w-3xl">
             <h2 className="text-2xl font-bold leading-tight text-slate-900 sm:text-3xl">
               Why leading brands choose{" "}
@@ -96,7 +96,7 @@ export default function WhyChooseSection() {
           </div>
         </div>
 
-        {/* Swiper Slider */}
+        {/* Feature Cards */}
         <Swiper
           modules={[Pagination]}
           spaceBetween={24}
@@ -104,18 +104,25 @@ export default function WhyChooseSection() {
           pagination={{ clickable: true, dynamicBullets: true }}
           breakpoints={{
             640: { slidesPerView: 2, spaceBetween: 24 },
-            1024: { slidesPerView: 2, spaceBetween: 30 },
-            1280: { slidesPerView: 3, spaceBetween: 30 },
+            1024: { slidesPerView: 3, spaceBetween: 24 },
+            1280: { slidesPerView: 4, spaceBetween: 24 },
           }}
           className="customer-swiper pb-14!"
         >
-          {WHY_FEATURES.map((item) => {
+          {WHY_FEATURES.map((item, index) => {
             const IconComponent = item.icon;
+            const isAlternate = index % 2 === 1;
             return (
               <SwiperSlide key={item.title} className="h-auto">
-                <div className="group flex h-full flex-col overflow-hidden rounded-lg border border-slate-100 bg-slate-50 transition-all duration-300 hover:bg-white hover:shadow-xl sm:rounded-3xl">
+                <div
+                  className={`group flex flex-col overflow-hidden rounded-lg border border-slate-100 bg-slate-50 transition-all duration-300 hover:bg-white hover:shadow-xl sm:rounded-3xl ${
+                    isAlternate
+                      ? "h-100 sm:h-110"
+                      : "h-110 sm:h-120"
+                  }`}
+                >
                   {/* Card Image Wrapper */}
-                  <div className="relative h-36 shrink-0 overflow-hidden sm:h-56">
+                  <div className="relative h-35 shrink-0 overflow-hidden sm:h-56">
                     <img
                       src={item.image}
                       alt={item.title}

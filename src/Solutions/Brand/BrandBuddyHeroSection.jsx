@@ -18,17 +18,17 @@ export default function BrandBuddyHeroSection({
         <div className="grid grid-cols-1 items-center gap-6 sm:gap-12 lg:grid-cols-2 lg:gap-8">
           {/* Left Column: Text & CTA */}
           <div className="max-w-xl">
-            <span className="mb-6 inline-block rounded-full bg-blue-100 px-4 py-1.5 text-sm font-semibold text-(--primary,#3895d3) uppercase">
+            <span className="mb-6 inline-block rounded-full bg-blue-100 px-4 py-1.5 text-sm font-semibold text-(--primary,#44a5db) uppercase">
               {badge}
             </span>
 
-            <h1 className="mb-3 text-3xl leading-tight font-extrabold text-slate-900 sm:mb-6 sm:text-4xl lg:text-5xl">
+            <h1 className="mb-3 text-xl leading-tight font-extrabold text-slate-900 sm:mb-6 sm:text-2xl lg:text-3xl">
               {headingPrefix}{" "}
-              <span className="text-(--primary,#3895d3)">{highlightText}</span>{" "}
+              <span className="text-(--primary,#44a5db)">{highlightText}</span>{" "}
               {headingSuffix}
             </h1>
 
-            <p className="mb-4 leading-relaxed text-slate-600 sm:mb-10">
+            <p className="mb-4 leading-relaxed text-slate-800 sm:mb-10">
               {description}
             </p>
 

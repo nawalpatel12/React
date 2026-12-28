@@ -23,10 +23,10 @@ export default function SalesCoreFunctionalitySection({
       <div className="mx-auto max-w-7xl sm:px-4">
         {/* Header */}
         <div className="mb-5 text-center sm:mb-16">
-          <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">
+          <h2 className="text-xl font-bold text-slate-900 sm:text-3xl">
             {title}
           </h2>
-          <p className="mx-auto mt-3 max-w-3xl text-base text-slate-600">
+          <p className="mx-auto max-w-4xl text-base text-slate-600">
             {subtitle}
           </p>
           <div className="mx-auto mt-4 h-1.5 w-20 rounded-full bg-(--primary,#3895d3)" />
