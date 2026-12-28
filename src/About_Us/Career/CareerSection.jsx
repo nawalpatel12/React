@@ -25,10 +25,10 @@ export default function CareerSection({
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto max-w-4xl px-4 text-center text-white sm:px-6 lg:px-8">
-        <h3 className="text-sm font-semibold mb-10 uppercase tracking-widest ">
+        <h3 className="text-sm mb-10 uppercase tracking-widest ">
           Careers
         </h3>
-        <h1 className="mb-2 text-xl font-bold tracking-tight sm:mb-3 sm:text-3xl md:text-4xl">
+        <h1 className="mb-2 text-xl font-bold tracking-tight sm:mb-3 sm:text-2xl md:text-3xl">
           {title}
         </h1>
         <p className="text-base font-medium text-gray-200 sm:text-lg md:text-xl">
@@ -40,14 +40,14 @@ export default function CareerSection({
             <button
               type="button"
               onClick={onBookDemo}
-              className="cursor-pointer rounded bg-red-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-5 sm:py-2.5 sm:text-base"
+              className="cursor-pointer rounded bg-red-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-4 sm:py-2 sm:text-base"
             >
               {buttonText}
             </button>
           ) : (
             <Link
               to={buttonHref}
-              className="inline-block rounded bg-red-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-5 sm:py-2.5 sm:text-base"
+              className="inline-block  bg-red-500 px-2 py-2 text-sm font-medium text-white transition-colors hover:bg-red-600 sm:px-4 sm:py-2 sm:text-base"
             >
               {buttonText}
             </Link>

@@ -121,7 +121,7 @@ const Distribution = ({
           aria-label="Article categories"
           className={`${
             isMobileMenuOpen ? "block" : "hidden"
-          } absolute right-3 left-3 z-40 mt-2 rounded-md border border-amber-50 bg-white shadow-md md:relative md:inset-auto md:mt-4 md:block md:shadow-none`}
+          } absolute right-3 left-3 z-40  rounded-md border border-amber-50 bg-white shadow-md md:relative md:inset-auto md:mt-4 md:block md:shadow-none`}
         >
           {CATEGORIES.map((cat) => {
             const isActive = selectedCategory === cat.slug;
@@ -144,7 +144,7 @@ const Distribution = ({
         </nav>
       </aside>
 
-      <main className="mt-10 flex-1 px-0 sm:px-5 md:mt-4">
+      <main className="mt-6 flex-1 px-0 sm:px-5 md:mt-4">
         <article className="text-slate-700">
           <h1 className="mb-2 text-start text-2xl font-bold text-slate-900 sm:mb-6 sm:text-3xl">
             {displayTitle}

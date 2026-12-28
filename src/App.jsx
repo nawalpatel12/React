@@ -194,7 +194,6 @@ export default function App() {
                 advantageOverrides={config.advantageOverrides}
                 capabilityOverrides={config.capabilityOverrides}
                 blogOverrides={config.blogOverrides}
-                blogOverrides={config.blogOverrides}
               />
             }
           />

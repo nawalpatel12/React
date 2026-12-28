@@ -758,36 +758,41 @@ export const CAREER_PAGE_DATA = {
       title: "Unique Brand",
       description:
         "We have been in this space for the last 25+ years and effectively handling the Distribution domain with global brands.",
-      icon: "/partner.webp",
-      href: "/retail-partner-app",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbranding.592365d9.png&w=128&q=75",
     },
     {
       title: "Employer of Choice",
       description:
         "We are known for equal opportunities and employee-centric policies.",
-      icon: "/asset.webp",
-      href: "/asset-tracking-system",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femploye.4c7cb50c.png&w=128&q=75",
+      
     },
     {
       title: "Loyal Customers",
       description:
         "We have been providing end-to-end management for the distribution chains for a number of happy global customers.",
-      icon: "/rural.webp",
-      href: "/rural-distribution-management",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcustomers.3405fde4.png&w=128&q=75",
+      
     },
     {
       title: "State-of-the-art Solutions",
       description:
         "We have always adopted the newest technology trends in the domain and digital space and delivered the best solutions to the customers.",
-      icon: "/ai.webp",
-      href: "/ai-and-data-intelligence",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsolution.5a88804d.png&w=128&q=75",
+      
     },
     {
       title: "One Stop Solution",
       description:
         "HEERA provides an ability to the customer to be taken care of for their plethora of requirements across the business value chain.",
-      icon: "/ai.webp",
-      href: "/ai-and-data-intelligence",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftopsolution.e1f913ff.png&w=128&q=75",
+      
+    },
+    {
+      title: "Open Culture",
+      description:
+        "HEERA provides an open forum for expression of ideas, thoughts, changes and believes in treating each member with respect and compassion",
+      icon: "https://salesfusion.online/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fculture.862248a2.png&w=128&q=75",
     },
   ],
   Vales: [
@@ -1056,7 +1061,8 @@ export const DEFAULT_CARDS = [
 
 export const ARTICLE_SECTIONS = [
   {
-    description: "Complete Guide A Distributor Management System (DMS) is a centralized software platform designed to manage, monitor, and optimize all distributor-related operations between manufacturers, distributors, and retailers. It helps organizations control sales, inventory, orders, assets, payments, schemes, and distributor performance in real time. Traditional distribution processes are often manual, fragmented, and error-prone, leading to stock mismatches, delayed deliveries, poor visibility, revenue leakage, and weak distributor relationships. A modern DMS solves these challenges by providing end-to-end visibility, automation, data analytics, and decision-support tools. Advanced DMS solutions integrate AI, data analytics, mobile applications, and cloud technology to enable demand forecasting, inventory optimization, route planning, asset tracking, and performance evaluation. This results in improved supply chain efficiency, lower operating costs, faster market reach, and stronger distributor accountability. DMS is widely used in FMCG, pharma, agriculture, electronics, and retail sectors.",
+    description:
+      "Complete Guide A Distributor Management System (DMS) is a centralized software platform designed to manage, monitor, and optimize all distributor-related operations between manufacturers, distributors, and retailers. It helps organizations control sales, inventory, orders, assets, payments, schemes, and distributor performance in real time. Traditional distribution processes are often manual, fragmented, and error-prone, leading to stock mismatches, delayed deliveries, poor visibility, revenue leakage, and weak distributor relationships. A modern DMS solves these challenges by providing end-to-end visibility, automation, data analytics, and decision-support tools. Advanced DMS solutions integrate AI, data analytics, mobile applications, and cloud technology to enable demand forecasting, inventory optimization, route planning, asset tracking, and performance evaluation. This results in improved supply chain efficiency, lower operating costs, faster market reach, and stronger distributor accountability. DMS is widely used in FMCG, pharma, agriculture, electronics, and retail sectors.",
     heading: "Core Components of a Distributor Management System",
     bullets: [
       "Distributor & retailer onboarding",
@@ -1158,7 +1164,8 @@ export const CPG_REASONS = [
 
 export const ARTICLE_SALES_PAGE = [
   {
-    description: "Sales Force Automation (SFA) in Distributor Management System – Sales Force Automation (SFA) is a key module of a Distributor Management System (DMS) that automates and manages the daily activities of sales representatives. It helps sales teams plan routes, visit retailers, capture orders, track collections, record market feedback, and monitor performance using mobile and cloud-based technology. In traditional distribution models, sales activities are manual and difficult to track, leading to missed visits, inaccurate orders, poor visibility, and low productivity. SFA integrated with DMS provides real-time data, standardized sales processes, and performance transparency. By enabling GPS tracking, digital order capture, live inventory visibility, and analytics dashboards, SFA improves sales efficiency, strengthens distributor–retailer relationships, and supports faster decision-making. It is especially critical for FMCG, pharma, agriculture, and rural distribution networks.",
+    description:
+      "Sales Force Automation (SFA) in Distributor Management System – Sales Force Automation (SFA) is a key module of a Distributor Management System (DMS) that automates and manages the daily activities of sales representatives. It helps sales teams plan routes, visit retailers, capture orders, track collections, record market feedback, and monitor performance using mobile and cloud-based technology. In traditional distribution models, sales activities are manual and difficult to track, leading to missed visits, inaccurate orders, poor visibility, and low productivity. SFA integrated with DMS provides real-time data, standardized sales processes, and performance transparency. By enabling GPS tracking, digital order capture, live inventory visibility, and analytics dashboards, SFA improves sales efficiency, strengthens distributor–retailer relationships, and supports faster decision-making. It is especially critical for FMCG, pharma, agriculture, and rural distribution networks.",
     heading: "1. Mobile-Based Sales Force Automation Integrated with DMS",
     bullets: [
       " Empowers sales reps with smartphones/tablets",
@@ -1195,9 +1202,10 @@ export const ARTICLE_SALES_PAGE = [
   },
 ];
 
-export const ARTICLE_RETAIL_PAGE =[
+export const ARTICLE_RETAIL_PAGE = [
   {
-    description: "Retailer Application in Distributor Management System A Retailer Application is a mobile or web-based interface within a Distributor Management System (DMS) that enables retailers to directly interact with distributors and manufacturers. It allows retailers to place orders, check product availability, track deliveries, view schemes, manage invoices, and make payments digitally. Traditionally, retailers depend on sales representatives and manual processes, which often cause order delays, stock unavailability, pricing errors, and poor communication. A retailer application streamlines these operations by providing real-time information, faster ordering, and transparent transactions. By integrating analytics, automation, and mobile technology, retailer applications improve order accuracy, sales efficiency, distributor coordination, and retailer satisfaction. This makes them a critical component of modern DMS, especially in CPG/FMCG, pharma, and retail distribution networks. Retailer Application for Distributor Management System",
+    description:
+      "Retailer Application in Distributor Management System A Retailer Application is a mobile or web-based interface within a Distributor Management System (DMS) that enables retailers to directly interact with distributors and manufacturers. It allows retailers to place orders, check product availability, track deliveries, view schemes, manage invoices, and make payments digitally. Traditionally, retailers depend on sales representatives and manual processes, which often cause order delays, stock unavailability, pricing errors, and poor communication. A retailer application streamlines these operations by providing real-time information, faster ordering, and transparent transactions. By integrating analytics, automation, and mobile technology, retailer applications improve order accuracy, sales efficiency, distributor coordination, and retailer satisfaction. This makes them a critical component of modern DMS, especially in CPG/FMCG, pharma, and retail distribution networks. Retailer Application for Distributor Management System",
     heading: "1. Mobile-Based Retailer Ordering Application in DMS",
     bullets: [
       "Enables anytime, anywhere order placement",
@@ -1212,7 +1220,8 @@ export const ARTICLE_RETAIL_PAGE =[
     ],
   },
   {
-    heading: "3. Digital Scheme, Pricing, and Promotion Management for Retailers",
+    heading:
+      "3. Digital Scheme, Pricing, and Promotion Management for Retailers",
     bullets: [
       "Transparent view of offers and discounts",
       "Ensures correct scheme application",
@@ -1232,11 +1241,12 @@ export const ARTICLE_RETAIL_PAGE =[
       "Improves cash flow and reduces disputes",
     ],
   },
-]
+];
 
-export const ARTICLE_RURAL_PAGE =[
+export const ARTICLE_RURAL_PAGE = [
   {
-    description: "A Rural Distributor Management System (DMS) is a digital platform designed to manage distribution operations in rural and semi-urban areas, where challenges such as limited internet connectivity, low digital literacy, dispersed retailers, and manual processes are common. Rural DMS helps manufacturers and distributors efficiently manage orders, inventory, deliveries, payments, assets, and retailer relationships through mobile-first and offline-capable solutions. It enables real-time or near-real-time data capture, improves visibility into rural markets, and reduces dependency on paper-based systems and sales representatives. By using automation, analytics, and simple user interfaces, a Rural DMS improves last-mile distribution, stock availability, service speed, and rural market penetration, making it especially valuable for FMCG, agriculture, pharma, and essential goods companies.",
+    description:
+      "A Rural Distributor Management System (DMS) is a digital platform designed to manage distribution operations in rural and semi-urban areas, where challenges such as limited internet connectivity, low digital literacy, dispersed retailers, and manual processes are common. Rural DMS helps manufacturers and distributors efficiently manage orders, inventory, deliveries, payments, assets, and retailer relationships through mobile-first and offline-capable solutions. It enables real-time or near-real-time data capture, improves visibility into rural markets, and reduces dependency on paper-based systems and sales representatives. By using automation, analytics, and simple user interfaces, a Rural DMS improves last-mile distribution, stock availability, service speed, and rural market penetration, making it especially valuable for FMCG, agriculture, pharma, and essential goods companies.",
     heading: "1. Offline-Enabled Mobile DMS for Rural Distribution",
     bullets: [
       "Works with poor or no internet connectivity",
@@ -1271,12 +1281,14 @@ export const ARTICLE_RURAL_PAGE =[
       "Supports better planning and decision-making",
     ],
   },
-]
+];
 
 export const ASSET_TRACKING_SECTIONS = [
   {
-    description: "Asset Management in a Distributor Management System (DMS) focuses on tracking, maintaining, and optimizing physical and digital assets used by distributors, such as vehicles, warehouses, delivery equipment, POS devices, refrigerators, pallets, vending units, and IT infrastructure. Poor asset visibility often leads to misuse, downtime, high maintenance costs, asset loss, and inefficient distribution operations. By integrating asset management into a DMS, organizations gain real-time visibility, lifecycle tracking, maintenance scheduling, and performance analytics of distributor-owned or company-owned assets. Advanced systems use data analytics and AI to predict asset failures, optimize utilization, and reduce operational costs. Effective asset management improves delivery efficiency, compliance, distributor accountability, and return on investment (ROI).",
-    heading: "1. AI-Based Asset Tracking and Utilization Optimization for Distributors",
+    description:
+      "Asset Management in a Distributor Management System (DMS) focuses on tracking, maintaining, and optimizing physical and digital assets used by distributors, such as vehicles, warehouses, delivery equipment, POS devices, refrigerators, pallets, vending units, and IT infrastructure. Poor asset visibility often leads to misuse, downtime, high maintenance costs, asset loss, and inefficient distribution operations. By integrating asset management into a DMS, organizations gain real-time visibility, lifecycle tracking, maintenance scheduling, and performance analytics of distributor-owned or company-owned assets. Advanced systems use data analytics and AI to predict asset failures, optimize utilization, and reduce operational costs. Effective asset management improves delivery efficiency, compliance, distributor accountability, and return on investment (ROI).",
+    heading:
+      "1. AI-Based Asset Tracking and Utilization Optimization for Distributors",
     bullets: [
       "Tracks vehicles, equipment, and storage assets in real time",
       "Uses analytics to improve asset usage and reduce idle time",
@@ -1290,7 +1302,8 @@ export const ASSET_TRACKING_SECTIONS = [
     ],
   },
   {
-    heading: "3. Integrated Asset Lifecycle Management in Distributor Management Systems",
+    heading:
+      "3. Integrated Asset Lifecycle Management in Distributor Management Systems",
     bullets: [
       "Manages assets from procurement to disposal",
       "Improves planning, depreciation tracking, and compliance",
@@ -1304,7 +1317,8 @@ export const ASSET_TRACKING_SECTIONS = [
     ],
   },
   {
-    heading: "5. Data-Driven Asset Cost Optimization for Distributor Operations",
+    heading:
+      "5. Data-Driven Asset Cost Optimization for Distributor Operations",
     bullets: [
       "Analyzes asset-related costs (fuel, maintenance, depreciation)",
       "Supports better investment and replacement decisions",
@@ -1314,7 +1328,8 @@ export const ASSET_TRACKING_SECTIONS = [
 
 export const AI_INTELLIGENCE_SECTIONS = [
   {
-    description: "Distributor Management involves planning, monitoring, and optimizing the flow of products from manufacturers to distributors and retailers. Traditional distributor management systems rely on manual reporting and basic software, which often results in poor demand forecasting, inventory mismatch, delayed deliveries, and revenue loss. By integrating Artificial Intelligence (AI) and Data Analytics, organizations can transform distributor management into a data-driven, predictive, and intelligent system. AI helps analyze large volumes of sales, inventory, and market data to identify patterns, predict demand, optimize stock levels, improve distributor performance, and support faster decision-making. This leads to reduced operational costs, improved customer satisfaction, and stronger supply chain efficiency.",
+    description:
+      "Distributor Management involves planning, monitoring, and optimizing the flow of products from manufacturers to distributors and retailers. Traditional distributor management systems rely on manual reporting and basic software, which often results in poor demand forecasting, inventory mismatch, delayed deliveries, and revenue loss. By integrating Artificial Intelligence (AI) and Data Analytics, organizations can transform distributor management into a data-driven, predictive, and intelligent system. AI helps analyze large volumes of sales, inventory, and market data to identify patterns, predict demand, optimize stock levels, improve distributor performance, and support faster decision-making. This leads to reduced operational costs, improved customer satisfaction, and stronger supply chain efficiency.",
     heading: "1. AI-Based Demand Forecasting for Distributor Networks",
     bullets: [
       "Uses machine learning to predict product demand by region and distributor",

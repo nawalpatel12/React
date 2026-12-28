@@ -19,7 +19,7 @@ export default function AboutUsHeroSection({
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto max-w-4xl px-4 text-center text-white sm:px-6 lg:px-8">
-        <h1 className="mb-2 text-2xl font-bold tracking-tight sm:mb-4 sm:text-4xl md:text-5xl">
+        <h1 className="mb-2 text-xl font-bold tracking-tight sm:mb-4 sm:text-2xl md:text-3xl">
           {title}
         </h1>
         <p className="text-base font-medium text-gray-200 sm:text-lg md:text-xl">

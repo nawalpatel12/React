@@ -33,17 +33,17 @@ export default function FaqSection() {
             return (
               <div
                 key={index}
-                className={`group rounded-xl border bg-white transition-all duration-300 sm:rounded-2xl ${
-                  isOpen
-                    ? "border-white shadow-[0_0_18px_rgba(255,255,255,0.78),0_0_38px_rgba(56,149,211,0.48)]"
-                    : "border-slate-200 hover:border-slate-300"
-                }`}
+                className="group rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:border-slate-300 sm:rounded-2xl"
               >
                 <button
                   type="button"
                   onClick={() => toggleAccordion(index)}
                   aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between p-3 text-left focus:outline-none sm:p-6"
+                  className={`flex w-full items-center justify-between rounded-xl p-3 text-left transition-all duration-300 focus:outline-none sm:rounded-2xl sm:p-6 ${
+                    isOpen
+                      ? "border-white shadow-[0_0_18px_rgba(255,255,255,0.78),0_0_38px_rgba(56,149,211,0.48)]"
+                      : ""
+                  }`}
                 >
                   <div className="flex items-center gap-2 sm:gap-4">
                     <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-(--primary,#3895d3)  transition-colors">

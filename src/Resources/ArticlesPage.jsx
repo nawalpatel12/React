@@ -122,7 +122,7 @@ export default function ArticlesPage() {
       {/* Sidebar: Categories */}
       <aside className="relative w-full px-3 md:w-72 md:shrink-0">
         <div className="flex items-center justify-between md:justify-start md:gap-5">
-          <h2 className="text-xl font-bold text-slate-900">Categories</h2>
+          <h2 className="text-3xl font-bold text-slate-900">Categories</h2>
           <button
             type="button"
             aria-label="Toggle categories"
@@ -141,7 +141,7 @@ export default function ArticlesPage() {
         <nav
           className={`${
             isMobileMenuOpen ? "block" : "hidden"
-          } absolute right-3 left-3 z-40 mt-2 rounded-md border border-amber-50 bg-white shadow-md md:relative md:inset-auto md:mt-4 md:block md:shadow-none`}
+          } absolute right-3 left-3 z-40  rounded-md border border-amber-50 bg-white shadow-md md:relative md:inset-auto md:mt-4 md:block md:shadow-none`}
         >
           {CATEGORIES.map((cat) => {
             const isActive = selectedCategory === cat.slug;
@@ -150,7 +150,7 @@ export default function ArticlesPage() {
                 <button
                   type="button"
                   onClick={() => handleCategorySelect(cat.slug)}
-                  className={`inline-block w-full px-3 py-2 text-start text-sm font-medium transition-colors ${
+                  className={`inline-block w-full px-3 py-2 text-start text-md font-medium transition-colors ${
                     isActive
                       ? "bg-(--primary,#3895d3) text-white"
                       : "text-black hover:bg-(--primary,#3895d3) hover:text-white"

@@ -17,7 +17,7 @@ export default function AboutOverviewSection({
           {paragraphs.map((text, index) => (
             <p
               key={index}
-              className="text-md font-sans text-[#242360]"
+              className="text-md font-normal text-[#242360]"
             >
               {text}
             </p>

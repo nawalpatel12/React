@@ -32,15 +32,15 @@ export default function AboutExperienceSection({
   return (
     <section className="w-full bg-white px-3 py-5 sm:px-6 sm:py-10 md:py-20 lg:px-8">
       <div className="mx-auto max-w-285 sm:px-4">
-        <h2 className="mb-2 text-center text-2xl font-bold text-slate-900 sm:mb-5 sm:text-3xl md:text-4xl">
+        <h2 className="mb-2 text-center text-xl font-bold text-slate-900 sm:mb-5 sm:text-2xl md:text-3xl">
           {title}
         </h2>
 
-        <p className="mx-auto mb-8 max-w-2xl text-center leading-5 text-slate-600 sm:leading-7.5">
+        <p className="mx-auto mb-8 max-w-lg text-center leading-5 text-slate-900 sm:leading-7.5">
           {subtitle}
         </p>
 
-        <div className="grid grid-cols-2 overflow-hidden rounded-2xl bg-[#242360] text-white sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 overflow-hidden bg-[#0e4b81] text-white sm:grid-cols-4 md:grid-cols-2 lg:grid-cols-4">
           {stats.map((stat, index) => {
             const IconComponent = stat.icon;
             const isLast = index === stats.length - 1;
@@ -54,9 +54,9 @@ export default function AboutExperienceSection({
                     : ""
                 }`}
               >
-                <div className="mb-3 rounded-full bg-white p-3 text-[#242360] shadow-sm sm:mb-6 md:p-4">
+                <div className="mb-3 rounded-b-3xl rounded-t-3xl bg-white p-3 text-[#242360] shadow-sm sm:mb-6 md:p-4">
                   <IconComponent
-                    className="h-5 w-5 sm:h-7 sm:w-7"
+                    className="h-6 w-3 sm:h-7 sm:w-4"
                     aria-hidden="true"
                   />
                 </div>
